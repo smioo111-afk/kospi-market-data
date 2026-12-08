@@ -73,7 +73,8 @@ raw URL: `https://raw.githubusercontent.com/<owner>/kospi-market-data/main/lates
 | `market_snapshot_1545` | 평일 15:45 | 한국장 당일 잠정치 |
 | `market_snapshot_1650` | 평일 16:50 | 한국장 갱신 + 직전 2거래일 확정치 재수집 |
 
-내용이 바뀌지 않은 실행은 commit하지 않는다. 커밋 메시지: `data: kr 2026-12-08 16:50`
+데이터가 그대로여도 실행마다 commit한다 (`generated_at`·`runs` 갱신 = 수집기 실행 기록).
+`archive/` 파일은 값이 바뀔 때만 다시 쓴다. 커밋 메시지: `data: kr 2026-12-08 16:50`
 (시장, 거래일, 실행 시각 KST).
 
 ## metric
