@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-08T11:00:50+09:00",
+  "generated_by": "us_snapshot_manual",
+  "market": "us",
+  "trade_date": "2026-12-07",
+  "metrics": {
+    "us_comp_chg_pct": {
+      "value": -1.49,
+      "unit": "%",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/COMP",
+      "collected_at": "2026-12-08T10:58:58+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_comp_close": {
+      "value": 23826.04,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/COMP",
+      "collected_at": "2026-12-08T10:58:58+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_dji_chg_pct": {
+      "value": -0.67,
+      "unit": "%",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/.DJI",
+      "collected_at": "2026-12-08T10:58:58+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_dji_close": {
+      "value": 50420.61,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/.DJI",
+      "collected_at": "2026-12-08T10:58:58+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_sox_chg_pct": {
+      "value": -3.96,
+      "unit": "%",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/SOX",
+      "collected_at": "2026-12-08T10:58:58+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_sox_close": {
+      "value": 8991.85,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/SOX",
+      "collected_at": "2026-12-08T10:58:58+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_spx_chg_pct": {
+      "value": -1.02,
+      "unit": "%",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/SPX",
+      "collected_at": "2026-12-08T10:58:58+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_spx_close": {
+      "value": 7222.54,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/SPX",
+      "collected_at": "2026-12-08T10:58:58+09:00",
+      "is_final": true,
+      "revised_from": null
+    }
+  },
+  "fred": {}
+}
