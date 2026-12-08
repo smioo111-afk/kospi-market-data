@@ -3,11 +3,16 @@
 한국장·미국장 마감 데이터 (kospi-analyzer `market_daily` 테이블의 JSON 사본).
 수집 잡이 끝날 때마다 자동으로 commit·push된다. 사람이 직접 고치지 않는다.
 
+> 이 README는 kospi-analyzer `exporters/market_json.py:render_readme()`가 스키마
+> 상수에서 생성해 데이터와 같은 커밋으로 push한다. 직접 고쳐도 다음 실행에서 덮어써진다.
+
 ## 주의 (먼저 읽기)
 
 - **FRED는 구조적으로 미국 1거래일 지연, 당일 방향은 HYG/LQD/IEF.**
-  `fred_*` 최신 관측일은 보통 직전 미국 거래일보다 하루 앞선다.
-  `stale`은 lag ≥ 2 거래일일 때만 true (lag 1은 정상).
+  FRED는 관측일 D 값을 D+1 미국 영업일 오전(9:15 CST 전후)에 공표한다. 그래서
+  `fred_*` 최신 관측일은 보통 직전 미국 거래일보다 하루 이전이다.
+  latest.json `stale`은 lag ≥ 2 거래일일 때만 true (lag 1은 정상).
+  history.json에서는 bool 대신 `credit_data_lag_sessions`(정수)로 지연 거래일 수를 준다.
   당일 신용·금리 방향은 `us_hyg_*`(HY), `us_lqd_*`(IG), `us_ief_*`(7-10년 국채)로 본다.
 - **`usdkrw_final_0200` ≠ `usdkrw_1530`.**
   `usdkrw_final_0200`은 야간장 포함 최종 종가(익일 02:00), `usdkrw_1530`은 15:30 종가(ECOS).
@@ -17,11 +22,14 @@
   DXY는 수집하지 않는다 (KIS 해외지수 마스터에 코드 없음).
 - **`frgn_futures_net_all_*`: 검증 미완료.**
   외국인 KOSPI200 선물 순매수, 전 월물 합산. 미니선물 포함 여부 미확인.
+- **`credit_proxy_hyg_minus_ief_pp`는 스프레드가 아니다.** ETF 가격 등락률 차이(%p)다.
 
 ## 파일 구조
 
 ```
+README.md                   이 문서 (코드에서 생성)
 latest.json                 최근 10거래일 (브리핑이 매일 읽는 고정 파일)
+history.json                한국 거래일별 핵심 지표 누적 (최근 120거래일)
 archive/kr/YYYY-MM-DD.json  한국 거래일 하루치
 archive/us/YYYY-MM-DD.json  미국 거래일 하루치 (KIS 지수·종목 + 그 관측일의 FRED 값)
 ```
@@ -64,6 +72,76 @@ raw URL: `https://raw.githubusercontent.com/<owner>/kospi-market-data/main/lates
 - 날짜 키: 한국 = 한국 영업일, 미국 = 미국 거래일(실행일 아님), FRED = 관측일.
 - 숫자는 반올림·단위 환산 없이 원본 그대로.
 
+### history.json
+
+```jsonc
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-09T16:50:10+09:00",   // KST, 마지막 갱신
+  "days": { "<한국 거래일 YYYY-MM-DD>": { ...아래 필드... } }   // 최신 날짜가 먼저
+}
+```
+
+- 갱신: 평일 16:50 실행(`market_snapshot_1650`)이 거래일로 끝난 뒤 1회. 같은 거래일 키는
+  덮어쓴다(확정치 반영). 지난 날짜 키는 다시 계산하지 않는다.
+- 레코드를 만들지 않는 경우: 휴장일, KOSPI 수집 실패(휴장 판정 불가), 15:45·미국장·수동 실행.
+- 보존: 최근 120거래일. 파일이 1MB(1,000,000바이트)를 넘으면
+  오래된 날짜부터 더 지운다 (수집기 로그에 WARNING).
+- 값이 없으면 null (추정 없음). 단위는 latest.json과 같다 (수급 백만원, 환산 없음).
+- 소급분(파일 최초 생성 시 직전 latest.json에 있던 거래일)은 `backfilled: true`.
+  FRED 계열은 null(그 시점 공표값을 알 수 없음), `run_*`도 null일 수 있다.
+  시계열 비교에서 FRED·lag은 `backfilled: false` 레코드만 쓴다.
+
+| 필드 | 단위 | 설명 |
+|---|---|---|
+| `kospi_close` | pt | KOSPI 종가 |
+| `kospi_chg_pct` | % | KOSPI 전일 대비 등락률 |
+| `kospi_high` | pt | KOSPI 고가 |
+| `kospi_low` | pt | KOSPI 저가 |
+| `kospi_tr_pbmn` | 백만원 | KOSPI 거래대금 |
+| `kosdaq_close` | pt | KOSDAQ 종가 |
+| `kosdaq_chg_pct` | % | KOSDAQ 전일 대비 등락률 |
+| `kosdaq_tr_pbmn` | 백만원 | KOSDAQ 거래대금 |
+| `k200f_close` | pt | KOSPI200 선물 근월물 종가 (당일만, tr_code에 근월물 코드) |
+| `vkospi` | pt | 변동성지수 종가 |
+| `adv_count` | 종목 | KOSPI 상승 종목 수 (당일만, 재수집 없음) |
+| `dec_count` | 종목 | KOSPI 하락 종목 수 (당일만) |
+| `usdkrw_1530` | 원 | 원/달러 15:30 종가 |
+| `ktb3y` | % | 국고채 3년 금리 |
+| `ktb10y` | % | 국고채 10년 금리 |
+| `investor_frgn_kospi` | 백만원 | KOSPI 외국인 순매수 금액 |
+| `investor_orgn_kospi` | 백만원 | KOSPI 기관 순매수 금액 |
+| `investor_prsn_kospi` | 백만원 | KOSPI 개인 순매수 금액 |
+| `investor_frgn_kosdaq` | 백만원 | KOSDAQ 외국인 순매수 금액 |
+| `frgn_futures_net_all_amt` | 백만원 | 외국인 KOSPI200 선물 순매수 금액 (전 월물, **검증 미완료**) |
+| `us_ref_date` | 날짜 | 직전 미 정규장 = 알려진 미국 거래일 중 이 한국 거래일보다 앞선 최근일 |
+| `us_spx_chg_pct` | % | S&P500 등락률 (us_ref_date 세션) |
+| `us_comp_chg_pct` | % | 나스닥종합 등락률 (us_ref_date 세션) |
+| `us_dji_chg_pct` | % | 다우 등락률 (us_ref_date 세션) |
+| `us_sox_chg_pct` | % | 필라델피아반도체 등락률 (us_ref_date 세션) |
+| `us_xlk_chg_pct` | % | XLK(기술) 등락률 (us_ref_date 세션) |
+| `us_xlc_chg_pct` | % | XLC(커뮤니케이션) 등락률 (us_ref_date 세션) |
+| `us_rsp_chg_pct` | % | RSP(S&P500 동일가중) 등락률 (us_ref_date 세션) |
+| `us_spy_chg_pct` | % | SPY 등락률 (us_ref_date 세션) |
+| `us_hyg_chg_pct` | % | HYG(하이일드 회사채 ETF) 등락률 (us_ref_date 세션) |
+| `us_lqd_chg_pct` | % | LQD(투자등급 회사채 ETF) 등락률 (us_ref_date 세션) |
+| `hy_oas_value` | % | ICE BofA US High Yield OAS — 그날 16:50 실행 시점 DB의 관측일 ≤ us_ref_date 중 최신 값 (소급분은 null) |
+| `hy_oas_obs_date` | 날짜 | `hy_oas_value`의 FRED 관측일 |
+| `ig_oas_value` | % | ICE BofA US Corporate (IG) OAS — 그날 16:50 실행 시점 DB의 관측일 ≤ us_ref_date 중 최신 값 (소급분은 null) |
+| `ig_oas_obs_date` | 날짜 | `ig_oas_value`의 FRED 관측일 |
+| `dgs10_value` | % | 미국채 10년 금리 — 그날 16:50 실행 시점 DB의 관측일 ≤ us_ref_date 중 최신 값 (소급분은 null) |
+| `dgs10_obs_date` | 날짜 | `dgs10_value`의 FRED 관측일 |
+| `dfii10_value` | % | 10년 TIPS 실질금리 — 그날 16:50 실행 시점 DB의 관측일 ≤ us_ref_date 중 최신 값 (소급분은 null) |
+| `dfii10_obs_date` | 날짜 | `dfii10_value`의 FRED 관측일 |
+| `usd_broad_value` | Index Jan 2006=100 | Nominal Broad U.S. Dollar Index (**DXY 아님**) — 그날 16:50 실행 시점 DB의 관측일 ≤ us_ref_date 중 최신 값 (소급분은 null) |
+| `usd_broad_obs_date` | 날짜 | `usd_broad_value`의 FRED 관측일 |
+| `credit_data_lag_sessions` | 거래일 (정수) | `hy_oas_obs_date`부터 `us_ref_date`까지의 미국 거래일 수 (같으면 0). `runs.us_last.us_calendar`로 셀 수 없으면 null. FRED는 관측일 D를 D+1 미국 영업일 오전에 공표하므로 16:50 기준 평소 값은 1 |
+| `credit_proxy_hyg_minus_ief_pp` | %p | `us_hyg_chg_pct` − `us_ief_chg_pct` (us_ref_date 세션). **ETF 가격 기반 프록시이며 스프레드가 아니다**. 음수 = 하이일드가 국채보다 약함(신용 악화 방향). 하나라도 null이면 null. 소수 6자리 반올림 |
+| `backfilled` | bool | true = 그날 16:50 실행이 아니라 나중에 소급 입력한 레코드. 이 경우 FRED 계열(`hy_oas_*`·`ig_oas_*`·`dgs10_*`·`dfii10_*`·`usd_broad_*`·`credit_data_lag_sessions`)은 그 시점 공표값을 알 수 없어 모두 null. 국내·미국 KIS 필드는 확정 종가라 유지. false = 그날 16:50 실행이 쓴 point-in-time 기록 |
+| `run_generated_at` | ISO8601 KST | 이 레코드를 쓴 16:50 실행 시각. 소급분은 null(실행 기록 없음) |
+| `run_failed_metrics` | list | 그 실행에서 수집 실패한 metric 전체 (history 밖 metric 포함). 소급분은 null |
+| `run_null_metrics` | list | 이 레코드에서 값이 null인 데이터 필드 (`credit_*`·`run_*`, 소급분의 정책상 null인 FRED 계열 제외) |
+
 ## 갱신 시각 (KST)
 
 | 잡 | 시각 | 내용 |
@@ -71,10 +149,11 @@ raw URL: `https://raw.githubusercontent.com/<owner>/kospi-market-data/main/lates
 | `us_snapshot_0630` | 화~토 06:30 | 미국장 마감 (KIS) + FRED |
 | `us_snapshot_0830` | 화~토 08:30 | 재실행 (FRED 늦은 갱신 대비) |
 | `market_snapshot_1545` | 평일 15:45 | 한국장 당일 잠정치 |
-| `market_snapshot_1650` | 평일 16:50 | 한국장 갱신 + 직전 2거래일 확정치 재수집 |
+| `market_snapshot_1650` | 평일 16:50 | 한국장 갱신 + 직전 2거래일 확정치 재수집 + history.json |
 
+한국장 수집 시각 설정: 15:45 / 16:50.
 데이터가 그대로여도 실행마다 commit한다 (`generated_at`·`runs` 갱신 = 수집기 실행 기록).
-`archive/` 파일은 값이 바뀔 때만 다시 쓴다. 커밋 메시지: `data: kr 2026-12-08 16:50`
+`archive/`·README는 내용이 바뀔 때만 다시 쓴다. 커밋 메시지: `data: kr 2026-12-08 16:50`
 (시장, 거래일, 실행 시각 KST).
 
 ## metric
@@ -83,42 +162,61 @@ raw URL: `https://raw.githubusercontent.com/<owner>/kospi-market-data/main/lates
 
 | metric | 단위 | 출처 | 설명 |
 |---|---|---|---|
-| kospi_close / kosdaq_close | pt | KIS FHPUP02120000 | 지수 종가 |
-| kospi_chg_pct / kosdaq_chg_pct | % | KIS FHPUP02120000 | 전일 대비 등락률 |
-| kospi_high, kospi_low / kosdaq_high, kosdaq_low | pt | KIS FHPUP02120000 | 고가·저가 |
-| kospi_tr_pbmn / kosdaq_tr_pbmn | 백만원 | KIS FHPUP02120000 | 거래대금 |
-| vkospi | pt | KIS FHPUP02120000/0503 | 변동성지수 종가 |
-| adv_count, dec_count, unch_count | 종목 | KIS FHPUP02100000 | KOSPI 상승·하락·보합 종목 수 (당일만, 재수집 없음) |
-| upper_limit, lower_limit | 종목 | KIS FHPUP02100000 | KOSPI 상한가·하한가 종목 수 (당일만) |
-| investor_{frgn,orgn,prsn}_kospi | 백만원 | KIS FHPTJ04040000/KSP | KOSPI 외국인·기관·개인 순매수 금액 |
-| investor_{frgn,orgn,prsn}_kosdaq | 백만원 | KIS FHPTJ04040000/KSQ | KOSDAQ 외국인·기관·개인 순매수 금액 |
-| frgn_futures_net_all_qty | 계약 | KIS FHPTJ04040000/K2I | 외국인 KOSPI200 선물 순매수 (전 월물, **검증 미완료**) |
-| frgn_futures_net_all_amt | 백만원 | KIS FHPTJ04040000/K2I | 같은 항목 금액 (**검증 미완료**) |
-| k200f_close | pt | KIS FHKIF03020100 | KOSPI200 선물 근월물 종가 (tr_code에 근월물 코드) |
-| ktb3y / ktb10y | % | KIS FHKST03030100 | 국고채 3년·10년 금리 |
-| usdkrw_final_0200 | 원 | KIS FHKST03030100/FX@KRW | 원/달러 야간장 포함 최종 종가 (당일 행 없음) |
-| usdkrw_1530 | 원 | ECOS 731Y003/0000003 | 원/달러 15:30 종가 |
+| `kospi_close` | pt | KIS FHPUP02120000/0001 | KOSPI 종가 |
+| `kospi_chg_pct` | % | KIS FHPUP02120000/0001 | KOSPI 전일 대비 등락률 |
+| `kospi_high` | pt | KIS FHPUP02120000/0001 | KOSPI 고가 |
+| `kospi_low` | pt | KIS FHPUP02120000/0001 | KOSPI 저가 |
+| `kospi_tr_pbmn` | 백만원 | KIS FHPUP02120000/0001 | KOSPI 거래대금 |
+| `kosdaq_close` | pt | KIS FHPUP02120000/1001 | KOSDAQ 종가 |
+| `kosdaq_chg_pct` | % | KIS FHPUP02120000/1001 | KOSDAQ 전일 대비 등락률 |
+| `kosdaq_high` | pt | KIS FHPUP02120000/1001 | KOSDAQ 고가 |
+| `kosdaq_low` | pt | KIS FHPUP02120000/1001 | KOSDAQ 저가 |
+| `kosdaq_tr_pbmn` | 백만원 | KIS FHPUP02120000/1001 | KOSDAQ 거래대금 |
+| `vkospi` | pt | KIS FHPUP02120000/0503 | 변동성지수 종가 |
+| `adv_count` | 종목 | KIS FHPUP02100000/0001 | KOSPI 상승 종목 수 (당일만, 재수집 없음) |
+| `dec_count` | 종목 | KIS FHPUP02100000/0001 | KOSPI 하락 종목 수 (당일만) |
+| `unch_count` | 종목 | KIS FHPUP02100000/0001 | KOSPI 보합 종목 수 (당일만) |
+| `upper_limit` | 종목 | KIS FHPUP02100000/0001 | KOSPI 상한가 종목 수 (당일만) |
+| `lower_limit` | 종목 | KIS FHPUP02100000/0001 | KOSPI 하한가 종목 수 (당일만) |
+| `investor_frgn_kospi` | 백만원 | KIS FHPTJ04040000/KSP | KOSPI 외국인 순매수 금액 |
+| `investor_orgn_kospi` | 백만원 | KIS FHPTJ04040000/KSP | KOSPI 기관 순매수 금액 |
+| `investor_prsn_kospi` | 백만원 | KIS FHPTJ04040000/KSP | KOSPI 개인 순매수 금액 |
+| `investor_frgn_kosdaq` | 백만원 | KIS FHPTJ04040000/KSQ | KOSDAQ 외국인 순매수 금액 |
+| `investor_orgn_kosdaq` | 백만원 | KIS FHPTJ04040000/KSQ | KOSDAQ 기관 순매수 금액 |
+| `investor_prsn_kosdaq` | 백만원 | KIS FHPTJ04040000/KSQ | KOSDAQ 개인 순매수 금액 |
+| `frgn_futures_net_all_qty` | 계약 | KIS FHPTJ04040000/K2I | 외국인 KOSPI200 선물 순매수 (전 월물, **검증 미완료**) |
+| `frgn_futures_net_all_amt` | 백만원 | KIS FHPTJ04040000/K2I | 외국인 KOSPI200 선물 순매수 금액 (전 월물, **검증 미완료**) |
+| `k200f_close` | pt | KIS FHKIF03020100 | KOSPI200 선물 근월물 종가 (당일만, tr_code에 근월물 코드) |
+| `ktb3y` | % | KIS FHKST03030100/Y0101 | 국고채 3년 금리 |
+| `ktb10y` | % | KIS FHKST03030100/Y0106 | 국고채 10년 금리 |
+| `usdkrw_final_0200` | 원 | KIS FHKST03030100/FX@KRW | 원/달러 야간장 포함 최종 종가 (익일 02:00, 당일 행 없음) |
+| `usdkrw_1530` | 원 | ECOS 731Y003/0000003 | 원/달러 15:30 종가 |
 
 ### 미국 (`us`)
 
 | metric | 단위 | 출처 | 설명 |
 |---|---|---|---|
-| us_{comp,spx,dji,sox}_close | pt | KIS FHKST03030100 | 나스닥종합·S&P500·다우·필라델피아반도체 종가 |
-| us_{comp,spx,dji,sox}_chg_pct | % | KIS FHKST03030100 | 등락률 |
-| us_{sym}_close | USD | KIS HHDFS76240000 | 종목·ETF 종가 (tr_code 끝 = 거래소 NAS/NYS/AMS) |
-| us_{sym}_chg_pct | % | KIS HHDFS76240000 | 등락률 |
+| `us_comp_close` | pt | KIS FHKST03030100/COMP | 나스닥종합 종가 |
+| `us_comp_chg_pct` | % | KIS FHKST03030100/COMP | 나스닥종합 등락률 |
+| `us_spx_close` | pt | KIS FHKST03030100/SPX | S&P500 종가 |
+| `us_spx_chg_pct` | % | KIS FHKST03030100/SPX | S&P500 등락률 |
+| `us_dji_close` | pt | KIS FHKST03030100/.DJI | 다우 종가 |
+| `us_dji_chg_pct` | % | KIS FHKST03030100/.DJI | 다우 등락률 |
+| `us_sox_close` | pt | KIS FHKST03030100/SOX | 필라델피아반도체 종가 |
+| `us_sox_chg_pct` | % | KIS FHKST03030100/SOX | 필라델피아반도체 등락률 |
+| `us_{sym}_close` | USD | KIS HHDFS76240000 | 종목·ETF 종가 (tr_code 끝 = 거래소 NAS/NYS/AMS) |
+| `us_{sym}_chg_pct` | % | KIS HHDFS76240000 | 등락률 |
 
-`{sym}`: 종목 nvda, avgo, mu, crwv, tsm, orcl / 섹터 ETF xlk, xle, xlf, xlv, xly, xlp,
-xli, xlb, xlu, xlre, xlc / ewy, spy, rsp / 신용·금리 대용 hyg, lqd, ief.
+`{sym}`: nvda, avgo, mu, crwv, tsm, orcl, xlk, xle, xlf, xlv, xly, xlp, xli, xlb, xlu, xlre, xlc, ewy, spy, rsp, hyg, lqd, ief.
 
 ### FRED (`fred`)
 
 | metric | 단위 | series | 설명 |
 |---|---|---|---|
-| fred_dgs10 | % | DGS10 | 미국채 10년 금리 |
-| fred_dfii10 | % | DFII10 | 10년 TIPS 실질금리 |
-| fred_hy_oas | % | BAMLH0A0HYM2 | ICE BofA US High Yield OAS |
-| fred_ig_oas | % | BAMLC0A0CM | ICE BofA US Corporate (IG) OAS |
-| fred_usd_broad | Index Jan 2006=100 | DTWEXBGS | Nominal Broad U.S. Dollar Index (**DXY 아님**) |
+| `fred_dgs10` | % | DGS10 | 미국채 10년 금리 |
+| `fred_dfii10` | % | DFII10 | 10년 TIPS 실질금리 |
+| `fred_hy_oas` | % | BAMLH0A0HYM2 | ICE BofA US High Yield OAS |
+| `fred_ig_oas` | % | BAMLC0A0CM | ICE BofA US Corporate (IG) OAS |
+| `fred_usd_broad` | Index Jan 2006=100 | DTWEXBGS | Nominal Broad U.S. Dollar Index (**DXY 아님**) |
 
 FRED 최신 관측치는 `is_final: false`(잠정), 그 이전은 true. 값 "."(결측)은 null.
