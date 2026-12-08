@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-08T10:53:16+09:00",
+  "generated_by": "manual",
+  "kr": {},
+  "us": {},
+  "fred": {
+    "fred_dgs10": {
+      "latest_obs_date": null,
+      "lag_trading_days": null,
+      "lag_lower_bound": null,
+      "stale": null,
+      "obs": []
+    },
+    "fred_dfii10": {
+      "latest_obs_date": null,
+      "lag_trading_days": null,
+      "lag_lower_bound": null,
+      "stale": null,
+      "obs": []
+    },
+    "fred_hy_oas": {
+      "latest_obs_date": null,
+      "lag_trading_days": null,
+      "lag_lower_bound": null,
+      "stale": null,
+      "obs": []
+    },
+    "fred_ig_oas": {
+      "latest_obs_date": null,
+      "lag_trading_days": null,
+      "lag_lower_bound": null,
+      "stale": null,
+      "obs": []
+    },
+    "fred_usd_broad": {
+      "latest_obs_date": null,
+      "lag_trading_days": null,
+      "lag_lower_bound": null,
+      "stale": null,
+      "obs": []
+    }
+  },
+  "runs": {
+    "kr_last": null,
+    "us_last": null
+  }
+}
