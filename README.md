@@ -114,6 +114,10 @@ raw URL: `https://raw.githubusercontent.com/<owner>/kospi-market-data/main/lates
 | `investor_prsn_kospi` | 백만원 | KOSPI 개인 순매수 금액 |
 | `investor_frgn_kosdaq` | 백만원 | KOSDAQ 외국인 순매수 금액 |
 | `frgn_futures_net_all_amt` | 백만원 | 외국인 KOSPI200 선물 순매수 금액 (전 월물, **검증 미완료**) |
+| `k200f_night_session_date` | 날짜 | 이 거래일 06:00에 끝난 야간선물 세션의 시작일 = 직전 한국 거래일 |
+| `k200f_night_close` | pt | 그 세션 근월물 종가 (없으면 null, 더 오래된 세션으로 대체하지 않음) |
+| `k200f_night_ref_close` | pt | 같은 계약의 세션 시작일 주간 종가 (야간 기준가) |
+| `k200f_night_collected_at` | ISO8601 KST | `k200f_night_close` 수집 시각 |
 | `us_ref_date` | 날짜 | 직전 미 정규장 = 알려진 미국 거래일 중 이 한국 거래일보다 앞선 최근일 |
 | `us_spx_chg_pct` | % | S&P500 등락률 (us_ref_date 세션) |
 | `us_comp_chg_pct` | % | 나스닥종합 등락률 (us_ref_date 세션) |
@@ -125,6 +129,8 @@ raw URL: `https://raw.githubusercontent.com/<owner>/kospi-market-data/main/lates
 | `us_spy_chg_pct` | % | SPY 등락률 (us_ref_date 세션) |
 | `us_hyg_chg_pct` | % | HYG(하이일드 회사채 ETF) 등락률 (us_ref_date 세션) |
 | `us_lqd_chg_pct` | % | LQD(투자등급 회사채 ETF) 등락률 (us_ref_date 세션) |
+| `us_vix_close` | pt | VIX(Cboe 변동성지수, 16:15 ET 최종값) 종가 (us_ref_date 세션) |
+| `us_vix_chg_pct` | % | VIX(Cboe 변동성지수, 16:15 ET 최종값) 등락률 (us_ref_date 세션) |
 | `hy_oas_value` | % | ICE BofA US High Yield OAS — 그날 16:50 실행 시점 DB의 관측일 ≤ us_ref_date 중 최신 값 (소급분은 null) |
 | `hy_oas_obs_date` | 날짜 | `hy_oas_value`의 FRED 관측일 |
 | `ig_oas_value` | % | ICE BofA US Corporate (IG) OAS — 그날 16:50 실행 시점 DB의 관측일 ≤ us_ref_date 중 최신 값 (소급분은 null) |
@@ -140,7 +146,7 @@ raw URL: `https://raw.githubusercontent.com/<owner>/kospi-market-data/main/lates
 | `backfilled` | bool | true = 그날 16:50 실행이 아니라 나중에 소급 입력한 레코드. 이 경우 FRED 계열(`hy_oas_*`·`ig_oas_*`·`dgs10_*`·`dfii10_*`·`usd_broad_*`·`credit_data_lag_sessions`)은 그 시점 공표값을 알 수 없어 모두 null. 국내·미국 KIS 필드는 확정 종가라 유지. false = 그날 16:50 실행이 쓴 point-in-time 기록 |
 | `run_generated_at` | ISO8601 KST | 이 레코드를 쓴 16:50 실행 시각. 소급분은 null(실행 기록 없음) |
 | `run_failed_metrics` | list | 그 실행에서 수집 실패한 metric 전체 (history 밖 metric 포함). 소급분은 null |
-| `run_null_metrics` | list | 이 레코드에서 값이 null인 데이터 필드 (`credit_*`·`run_*`, 소급분의 정책상 null인 FRED 계열 제외) |
+| `run_null_metrics` | list | 이 레코드에서 값이 null인 데이터 필드 (`credit_*`·`run_*`·야간 세션일·수집 시각, 소급분의 정책상 null인 FRED 계열 제외) |
 
 ## 갱신 시각 (KST)
 
@@ -191,6 +197,11 @@ raw URL: `https://raw.githubusercontent.com/<owner>/kospi-market-data/main/lates
 | `ktb10y` | % | KIS FHKST03030100/Y0106 | 국고채 10년 금리 |
 | `usdkrw_final_0200` | 원 | KIS FHKST03030100/FX@KRW | 원/달러 야간장 포함 최종 종가 (익일 02:00, 당일 행 없음) |
 | `usdkrw_1530` | 원 | ECOS 731Y003/0000003 | 원/달러 15:30 종가 |
+| `k200f_night_close` | pt | KIS FHKIF03020100/CM | KOSPI200 야간선물 근월물 종가 (세션 18:00~익일 06:00, 날짜 = 세션 시작일, 미국장 잡 06:30·08:30이 수집) |
+| `k200f_night_high` | pt | KIS FHKIF03020100/CM | 같은 세션 고가 |
+| `k200f_night_low` | pt | KIS FHKIF03020100/CM | 같은 세션 저가 |
+| `k200f_night_vol` | 계약 | KIS FHKIF03020100/CM | 같은 세션 거래량. 근월물 거래가 없으면 야간 4개 값 null + failed_metrics에 사유 (차월물로 바꾸지 않음) |
+| `k200f_night_ref_close` | pt | KIS FHKIF03020100/F | 같은 계약의 세션 시작일 주간 종가 = 야간 기준가 |
 
 ### 미국 (`us`)
 
@@ -204,10 +215,17 @@ raw URL: `https://raw.githubusercontent.com/<owner>/kospi-market-data/main/lates
 | `us_dji_chg_pct` | % | KIS FHKST03030100/.DJI | 다우 등락률 |
 | `us_sox_close` | pt | KIS FHKST03030100/SOX | 필라델피아반도체 종가 |
 | `us_sox_chg_pct` | % | KIS FHKST03030100/SOX | 필라델피아반도체 등락률 |
+| `us_vix_close` | pt | KIS FHKST03030100/VIX | VIX(Cboe 변동성지수, 16:15 ET 최종값) 종가 |
+| `us_vix_chg_pct` | % | KIS FHKST03030100/VIX | VIX(Cboe 변동성지수, 16:15 ET 최종값) 등락률 |
 | `us_{sym}_close` | USD | KIS HHDFS76240000 | 종목·ETF 종가 (tr_code 끝 = 거래소 NAS/NYS/AMS) |
 | `us_{sym}_chg_pct` | % | KIS HHDFS76240000 | 등락률 |
 
 `{sym}`: nvda, avgo, mu, crwv, tsm, orcl, xlk, xle, xlf, xlv, xly, xlp, xli, xlb, xlu, xlre, xlc, ewy, spy, rsp, hyg, lqd, ief.
+
+종목·ETF 값은 조회 시점 현재가(시간외 포함)일 수 있어 정규장 16:00 ET 종가가 아닐 수 있다 →
+`is_final: false`(잠정). 지수(`us_spx` 등)는 장 마감 확정치라 true.
+휴장은 NYSE 거래소 달력으로만 판정한다 (`runs.us_last.us_calendar` = 달력상 거래일).
+달력상 거래일인데 지수가 모두 그날 행을 주지 않으면 null + `failed_metrics` 사유 "전 지수 지연".
 
 ### FRED (`fred`)
 

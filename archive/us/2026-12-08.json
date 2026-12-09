@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T08:30:24+09:00",
-  "generated_by": "us_snapshot_0830",
+  "generated_at": "2026-12-09T15:45:14+09:00",
+  "generated_by": "market_snapshot_1545",
   "market": "us",
   "trade_date": "2026-12-08",
   "metrics": {
     "us_avgo_chg_pct": {
-      "value": 0.09,
+      "value": 0.59,
       "unit": "%",
       "source": "KIS",
       "tr_code": "HHDFS76240000/NAS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 0.82
+      "revised_from": 0.09
     },
     "us_avgo_close": {
-      "value": 310.5,
+      "value": 312.04,
       "unit": "USD",
       "source": "KIS",
       "tr_code": "HHDFS76240000/NAS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 312.7525
+      "revised_from": 310.5
     },
     "us_comp_chg_pct": {
       "value": 0.84,
@@ -42,22 +42,22 @@
       "revised_from": null
     },
     "us_crwv_chg_pct": {
-      "value": -1.59,
+      "value": -0.8,
       "unit": "%",
       "source": "KIS",
       "tr_code": "HHDFS76240000/NAS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": -0.73
+      "revised_from": -1.59
     },
     "us_crwv_close": {
-      "value": 44.51,
+      "value": 44.87,
       "unit": "USD",
       "source": "KIS",
       "tr_code": "HHDFS76240000/NAS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 44.9002
+      "revised_from": 44.51
     },
     "us_dji_chg_pct": {
       "value": 0.63,
@@ -78,22 +78,22 @@
       "revised_from": null
     },
     "us_ewy_chg_pct": {
-      "value": 1.77,
+      "value": 1.65,
       "unit": "%",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 1.51
+      "revised_from": 1.77
     },
     "us_ewy_close": {
-      "value": 146.6967,
+      "value": 146.53,
       "unit": "USD",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 146.3255
+      "revised_from": 146.6967
     },
     "us_hyg_chg_pct": {
       "value": 0.07,
@@ -150,76 +150,76 @@
       "revised_from": 103.22
     },
     "us_mu_chg_pct": {
-      "value": -2.26,
+      "value": -1.91,
       "unit": "%",
       "source": "KIS",
       "tr_code": "HHDFS76240000/NAS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": -1.77
+      "revised_from": -2.26
     },
     "us_mu_close": {
-      "value": 662.8045,
+      "value": 665.15,
       "unit": "USD",
       "source": "KIS",
       "tr_code": "HHDFS76240000/NAS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 666.11
+      "revised_from": 662.8045
     },
     "us_nvda_chg_pct": {
-      "value": -0.59,
+      "value": -0.77,
       "unit": "%",
       "source": "KIS",
       "tr_code": "HHDFS76240000/NAS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": -0.5
+      "revised_from": -0.59
     },
     "us_nvda_close": {
-      "value": 130.0988,
+      "value": 129.86,
       "unit": "USD",
       "source": "KIS",
       "tr_code": "HHDFS76240000/NAS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 130.2097
+      "revised_from": 130.0988
     },
     "us_orcl_chg_pct": {
-      "value": 1.76,
+      "value": 2.51,
       "unit": "%",
       "source": "KIS",
       "tr_code": "HHDFS76240000/NYS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 2.23
+      "revised_from": 1.76
     },
     "us_orcl_close": {
-      "value": 96.47,
+      "value": 97.18,
       "unit": "USD",
       "source": "KIS",
       "tr_code": "HHDFS76240000/NYS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 96.91
+      "revised_from": 96.47
     },
     "us_rsp_chg_pct": {
-      "value": -0.09,
+      "value": 0.0,
       "unit": "%",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 0.16
+      "revised_from": -0.09
     },
     "us_rsp_close": {
-      "value": 217.583,
+      "value": 217.78,
       "unit": "USD",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 218.12
+      "revised_from": 217.583
     },
     "us_sox_chg_pct": {
       "value": -0.65,
@@ -258,166 +258,166 @@
       "revised_from": null
     },
     "us_spy_chg_pct": {
-      "value": 0.14,
+      "value": 0.45,
       "unit": "%",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 0.31
+      "revised_from": 0.14
     },
     "us_spy_close": {
-      "value": 722.1299,
+      "value": 724.36,
       "unit": "USD",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 723.35
+      "revised_from": 722.1299
     },
     "us_tsm_chg_pct": {
-      "value": -0.95,
+      "value": -0.93,
       "unit": "%",
       "source": "KIS",
       "tr_code": "HHDFS76240000/NYS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": -0.75
+      "revised_from": -0.95
     },
     "us_tsm_close": {
-      "value": 337.56,
+      "value": 337.64,
       "unit": "USD",
       "source": "KIS",
       "tr_code": "HHDFS76240000/NYS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 338.26
+      "revised_from": 337.56
     },
     "us_xlb_chg_pct": {
-      "value": -1.76,
+      "value": -1.14,
       "unit": "%",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": -1.88
+      "revised_from": -1.76
     },
     "us_xlb_close": {
-      "value": 50.81,
+      "value": 51.13,
       "unit": "USD",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 50.75
+      "revised_from": 50.81
     },
     "us_xlc_chg_pct": {
-      "value": 1.54,
+      "value": 1.69,
       "unit": "%",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 1.52
+      "revised_from": 1.54
     },
     "us_xlc_close": {
-      "value": 111.6,
+      "value": 111.77,
       "unit": "USD",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 111.58
+      "revised_from": 111.6
     },
     "us_xle_chg_pct": {
-      "value": 0.33,
+      "value": 0.27,
       "unit": "%",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 0.26
+      "revised_from": 0.33
     },
     "us_xle_close": {
-      "value": 62.6935,
+      "value": 62.66,
       "unit": "USD",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 62.65
+      "revised_from": 62.6935
     },
     "us_xlf_chg_pct": {
-      "value": -0.03,
+      "value": 0.21,
       "unit": "%",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 0.17
+      "revised_from": -0.03
     },
     "us_xlf_close": {
-      "value": 56.2347,
+      "value": 56.37,
       "unit": "USD",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 56.3438
+      "revised_from": 56.2347
     },
     "us_xli_chg_pct": {
-      "value": -0.39,
+      "value": -0.08,
       "unit": "%",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": -0.22
+      "revised_from": -0.39
     },
     "us_xli_close": {
-      "value": 166.2658,
+      "value": 166.77,
       "unit": "USD",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 166.55
+      "revised_from": 166.2658
     },
     "us_xlk_chg_pct": {
-      "value": 1.04,
+      "value": 1.48,
       "unit": "%",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 1.38
+      "revised_from": 1.04
     },
     "us_xlk_close": {
-      "value": 158.87,
+      "value": 159.55,
       "unit": "USD",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 159.4
+      "revised_from": 158.87
     },
     "us_xlp_chg_pct": {
-      "value": -0.6,
+      "value": -0.51,
       "unit": "%",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": -0.4
+      "revised_from": -0.6
     },
     "us_xlp_close": {
-      "value": 91.8908,
+      "value": 91.98,
       "unit": "USD",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 92.08
+      "revised_from": 91.8908
     },
     "us_xlre_chg_pct": {
       "value": -0.27,
@@ -456,40 +456,40 @@
       "revised_from": null
     },
     "us_xlv_chg_pct": {
-      "value": 0.09,
+      "value": -0.13,
       "unit": "%",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": -0.09
+      "revised_from": 0.09
     },
     "us_xlv_close": {
-      "value": 185.5,
+      "value": 185.1,
       "unit": "USD",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 185.18
+      "revised_from": 185.5
     },
     "us_xly_chg_pct": {
-      "value": -0.37,
+      "value": -0.12,
       "unit": "%",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": -0.24
+      "revised_from": -0.37
     },
     "us_xly_close": {
-      "value": 116.9,
+      "value": 117.19,
       "unit": "USD",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
-      "collected_at": "2026-12-09T08:30:00+09:00",
+      "collected_at": "2026-12-09T09:51:56+09:00",
       "is_final": true,
-      "revised_from": 117.05
+      "revised_from": 116.9
     }
   },
   "fred": {}
