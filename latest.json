@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T06:35:30+09:00",
-  "generated_by": "us_snapshot_0630",
+  "generated_at": "2026-12-11T08:30:39+09:00",
+  "generated_by": "us_snapshot_0830",
   "kr": {
     "2026-12-10": {
       "adv_count": {
@@ -104,48 +104,48 @@
         "revised_from": null
       },
       "k200f_night_close": {
-        "value": null,
+        "value": 795.1,
         "unit": "pt",
         "source": "KIS",
-        "tr_code": "FHKIF03020100/CM",
-        "collected_at": "2026-12-11T06:30:00+09:00",
-        "is_final": false,
+        "tr_code": "FHKIF03020100/CM/A01703",
+        "collected_at": "2026-12-11T08:30:00+09:00",
+        "is_final": true,
         "revised_from": null
       },
       "k200f_night_high": {
-        "value": null,
+        "value": 834.6,
         "unit": "pt",
         "source": "KIS",
-        "tr_code": "FHKIF03020100/CM",
-        "collected_at": "2026-12-11T06:30:00+09:00",
-        "is_final": false,
+        "tr_code": "FHKIF03020100/CM/A01703",
+        "collected_at": "2026-12-11T08:30:00+09:00",
+        "is_final": true,
         "revised_from": null
       },
       "k200f_night_low": {
-        "value": null,
+        "value": 795.1,
         "unit": "pt",
         "source": "KIS",
-        "tr_code": "FHKIF03020100/CM",
-        "collected_at": "2026-12-11T06:30:00+09:00",
-        "is_final": false,
+        "tr_code": "FHKIF03020100/CM/A01703",
+        "collected_at": "2026-12-11T08:30:00+09:00",
+        "is_final": true,
         "revised_from": null
       },
       "k200f_night_ref_close": {
-        "value": null,
+        "value": 819.05,
         "unit": "pt",
         "source": "KIS",
-        "tr_code": "FHKIF03020100/F",
-        "collected_at": "2026-12-11T06:30:00+09:00",
-        "is_final": false,
+        "tr_code": "FHKIF03020100/F/A01703",
+        "collected_at": "2026-12-11T08:30:00+09:00",
+        "is_final": true,
         "revised_from": null
       },
       "k200f_night_vol": {
-        "value": null,
+        "value": 24167.0,
         "unit": "계약",
         "source": "KIS",
-        "tr_code": "FHKIF03020100/CM",
-        "collected_at": "2026-12-11T06:30:00+09:00",
-        "is_final": false,
+        "tr_code": "FHKIF03020100/CM/A01703",
+        "collected_at": "2026-12-11T08:30:00+09:00",
+        "is_final": true,
         "revised_from": null
       },
       "kosdaq_chg_pct": {
@@ -1565,22 +1565,22 @@
         "revised_from": null
       },
       "us_tsm_chg_pct": {
-        "value": -4.52,
+        "value": -4.87,
         "unit": "%",
         "source": "KIS",
         "tr_code": "HHDFS76240000/NYS",
-        "collected_at": "2026-12-11T06:30:00+09:00",
+        "collected_at": "2026-12-11T08:30:00+09:00",
         "is_final": false,
-        "revised_from": null
+        "revised_from": -4.52
       },
       "us_tsm_close": {
-        "value": 325.0,
+        "value": 323.81,
         "unit": "USD",
         "source": "KIS",
         "tr_code": "HHDFS76240000/NYS",
-        "collected_at": "2026-12-11T06:30:00+09:00",
+        "collected_at": "2026-12-11T08:30:00+09:00",
         "is_final": false,
-        "revised_from": null
+        "revised_from": 325.0
       },
       "us_vix_chg_pct": {
         "value": 26.53,
@@ -3518,17 +3518,12 @@
       "failed_metrics": []
     },
     "us_last": {
-      "at": "2026-12-11T06:30:00+09:00",
-      "job": "us_snapshot_0630",
+      "at": "2026-12-11T08:30:00+09:00",
+      "job": "us_snapshot_0830",
       "ref_date": "2026-12-10",
       "holiday": false,
-      "succeeded_count": 59,
+      "succeeded_count": 64,
       "failed_metrics": [
-        "k200f_night_close",
-        "k200f_night_high",
-        "k200f_night_low",
-        "k200f_night_ref_close",
-        "k200f_night_vol",
         "us_tsm_chg_pct",
         "us_tsm_close"
       ],
