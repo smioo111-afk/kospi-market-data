@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T15:45:14+09:00",
-  "generated_by": "market_snapshot_1545",
+  "generated_at": "2026-12-11T06:35:30+09:00",
+  "generated_by": "us_snapshot_0630",
   "market": "kr",
   "trade_date": "2026-12-08",
   "metrics": {
@@ -195,22 +195,22 @@
       "revised_from": 14184022.0
     },
     "ktb10y": {
-      "value": 3.826,
+      "value": 3.843,
       "unit": "%",
-      "source": "KIS",
-      "tr_code": "FHKST03030100/Y0106",
-      "collected_at": "2026-12-08T16:50:00+09:00",
+      "source": "ECOS",
+      "tr_code": "817Y002/010210000",
+      "collected_at": "2026-12-10T20:09:37+09:00",
       "is_final": true,
-      "revised_from": null
+      "revised_from": 3.826
     },
     "ktb3y": {
-      "value": 3.659,
+      "value": 3.682,
       "unit": "%",
-      "source": "KIS",
-      "tr_code": "FHKST03030100/Y0101",
-      "collected_at": "2026-12-08T16:50:00+09:00",
+      "source": "ECOS",
+      "tr_code": "817Y002/010200000",
+      "collected_at": "2026-12-10T20:09:37+09:00",
       "is_final": true,
-      "revised_from": null
+      "revised_from": 3.659
     },
     "lower_limit": {
       "value": 0.0,

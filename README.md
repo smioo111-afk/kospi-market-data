@@ -12,6 +12,7 @@
   FRED는 관측일 D 값을 D+1 미국 영업일 오전(9:15 CST 전후)에 공표한다. 그래서
   `fred_*` 최신 관측일은 보통 직전 미국 거래일보다 하루 이전이다.
   latest.json `stale`은 lag ≥ 2 거래일일 때만 true (lag 1은 정상).
+  단 `fred_usd_broad`(DTWEXBGS)는 주 1회 공표라 lag ≥ 7일 때만 true.
   history.json에서는 bool 대신 `credit_data_lag_sessions`(정수)로 지연 거래일 수를 준다.
   당일 신용·금리 방향은 `us_hyg_*`(HY), `us_lqd_*`(IG), `us_ief_*`(7-10년 국채)로 본다.
 - **`usdkrw_final_0200` ≠ `usdkrw_1530`.**
@@ -107,8 +108,8 @@ raw URL: `https://raw.githubusercontent.com/<owner>/kospi-market-data/main/lates
 | `adv_count` | 종목 | KOSPI 상승 종목 수 (당일만, 재수집 없음) |
 | `dec_count` | 종목 | KOSPI 하락 종목 수 (당일만) |
 | `usdkrw_1530` | 원 | 원/달러 15:30 종가 |
-| `ktb3y` | % | 국고채 3년 금리 |
-| `ktb10y` | % | 국고채 10년 금리 |
+| `ktb3y` | % | 국고채 3년 금리 (금투협 최종호가 15:30, ECOS 817Y002). 당일 ECOS 미공표면 KIS 값(장중일 수 있음, tr_code FHKST03030100/Y0101, is_final=false) → 다음 날 ECOS 공식값으로 수정 |
+| `ktb10y` | % | 국고채 10년 금리 (ktb3y와 같은 규칙, KIS 대체 tr_code …/Y0106) |
 | `investor_frgn_kospi` | 백만원 | KOSPI 외국인 순매수 금액 |
 | `investor_orgn_kospi` | 백만원 | KOSPI 기관 순매수 금액 |
 | `investor_prsn_kospi` | 백만원 | KOSPI 개인 순매수 금액 |
@@ -144,6 +145,7 @@ raw URL: `https://raw.githubusercontent.com/<owner>/kospi-market-data/main/lates
 | `credit_data_lag_sessions` | 거래일 (정수) | `hy_oas_obs_date`부터 `us_ref_date`까지의 미국 거래일 수 (같으면 0). `runs.us_last.us_calendar`로 셀 수 없으면 null. FRED는 관측일 D를 D+1 미국 영업일 오전에 공표하므로 16:50 기준 평소 값은 1 |
 | `credit_proxy_hyg_minus_ief_pp` | %p | `us_hyg_chg_pct` − `us_ief_chg_pct` (us_ref_date 세션). **ETF 가격 기반 프록시이며 스프레드가 아니다**. 음수 = 하이일드가 국채보다 약함(신용 악화 방향). 하나라도 null이면 null. 소수 6자리 반올림 |
 | `backfilled` | bool | true = 그날 16:50 실행이 아니라 나중에 소급 입력한 레코드. 이 경우 FRED 계열(`hy_oas_*`·`ig_oas_*`·`dgs10_*`·`dfii10_*`·`usd_broad_*`·`credit_data_lag_sessions`)은 그 시점 공표값을 알 수 없어 모두 null. 국내·미국 KIS 필드는 확정 종가라 유지. false = 그날 16:50 실행이 쓴 point-in-time 기록 |
+| `kr_refreshed_at` | ISO8601 KST | 국내 필드(국내·수급)를 다음 2거래일 16:50 실행이 DB 수정치(다음 날 재수집 확정값)로 다시 쓴 시각. 그 외 필드는 처음 쓴 그대로. 갱신 없으면 null |
 | `run_generated_at` | ISO8601 KST | 이 레코드를 쓴 16:50 실행 시각. 소급분은 null(실행 기록 없음) |
 | `run_failed_metrics` | list | 그 실행에서 수집 실패한 metric 전체 (history 밖 metric 포함). 소급분은 null |
 | `run_null_metrics` | list | 이 레코드에서 값이 null인 데이터 필드 (`credit_*`·`run_*`·야간 세션일·수집 시각, 소급분의 정책상 null인 FRED 계열 제외) |
@@ -193,8 +195,8 @@ raw URL: `https://raw.githubusercontent.com/<owner>/kospi-market-data/main/lates
 | `frgn_futures_net_all_qty` | 계약 | KIS FHPTJ04040000/K2I | 외국인 KOSPI200 선물 순매수 (전 월물, **검증 미완료**) |
 | `frgn_futures_net_all_amt` | 백만원 | KIS FHPTJ04040000/K2I | 외국인 KOSPI200 선물 순매수 금액 (전 월물, **검증 미완료**) |
 | `k200f_close` | pt | KIS FHKIF03020100 | KOSPI200 선물 근월물 종가 (당일만, tr_code에 근월물 코드) |
-| `ktb3y` | % | KIS FHKST03030100/Y0101 | 국고채 3년 금리 |
-| `ktb10y` | % | KIS FHKST03030100/Y0106 | 국고채 10년 금리 |
+| `ktb3y` | % | ECOS 817Y002/010200000 | 국고채 3년 금리 (금투협 최종호가 15:30, ECOS 817Y002). 당일 ECOS 미공표면 KIS 값(장중일 수 있음, tr_code FHKST03030100/Y0101, is_final=false) → 다음 날 ECOS 공식값으로 수정 |
+| `ktb10y` | % | ECOS 817Y002/010210000 | 국고채 10년 금리 (ktb3y와 같은 규칙, KIS 대체 tr_code …/Y0106) |
 | `usdkrw_final_0200` | 원 | KIS FHKST03030100/FX@KRW | 원/달러 야간장 포함 최종 종가 (익일 02:00, 당일 행 없음) |
 | `usdkrw_1530` | 원 | ECOS 731Y003/0000003 | 원/달러 15:30 종가 |
 | `k200f_night_close` | pt | KIS FHKIF03020100/CM | KOSPI200 야간선물 근월물 종가 (세션 18:00~익일 06:00, 날짜 = 세션 시작일, 미국장 잡 06:30·08:30이 수집) |

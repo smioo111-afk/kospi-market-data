@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T16:50:20+09:00",
-  "generated_by": "market_snapshot_1650",
+  "generated_at": "2026-12-11T06:35:30+09:00",
+  "generated_by": "us_snapshot_0630",
   "market": "kr",
   "trade_date": "2026-12-10",
   "metrics": {
@@ -104,6 +104,51 @@
       "is_final": false,
       "revised_from": null
     },
+    "k200f_night_close": {
+      "value": null,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKIF03020100/CM",
+      "collected_at": "2026-12-11T06:30:00+09:00",
+      "is_final": false,
+      "revised_from": null
+    },
+    "k200f_night_high": {
+      "value": null,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKIF03020100/CM",
+      "collected_at": "2026-12-11T06:30:00+09:00",
+      "is_final": false,
+      "revised_from": null
+    },
+    "k200f_night_low": {
+      "value": null,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKIF03020100/CM",
+      "collected_at": "2026-12-11T06:30:00+09:00",
+      "is_final": false,
+      "revised_from": null
+    },
+    "k200f_night_ref_close": {
+      "value": null,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKIF03020100/F",
+      "collected_at": "2026-12-11T06:30:00+09:00",
+      "is_final": false,
+      "revised_from": null
+    },
+    "k200f_night_vol": {
+      "value": null,
+      "unit": "계약",
+      "source": "KIS",
+      "tr_code": "FHKIF03020100/CM",
+      "collected_at": "2026-12-11T06:30:00+09:00",
+      "is_final": false,
+      "revised_from": null
+    },
     "kosdaq_chg_pct": {
       "value": 1.26,
       "unit": "%",
@@ -195,22 +240,22 @@
       "revised_from": null
     },
     "ktb10y": {
-      "value": 3.719,
+      "value": 3.73,
       "unit": "%",
-      "source": "KIS",
-      "tr_code": "FHKST03030100/Y0106",
-      "collected_at": "2026-12-10T16:50:00+09:00",
-      "is_final": false,
-      "revised_from": null
+      "source": "ECOS",
+      "tr_code": "817Y002/010210000",
+      "collected_at": "2026-12-10T20:09:37+09:00",
+      "is_final": true,
+      "revised_from": 3.719
     },
     "ktb3y": {
-      "value": 3.612,
+      "value": 3.628,
       "unit": "%",
-      "source": "KIS",
-      "tr_code": "FHKST03030100/Y0101",
-      "collected_at": "2026-12-10T16:50:00+09:00",
-      "is_final": false,
-      "revised_from": null
+      "source": "ECOS",
+      "tr_code": "817Y002/010200000",
+      "collected_at": "2026-12-10T20:09:37+09:00",
+      "is_final": true,
+      "revised_from": 3.612
     },
     "lower_limit": {
       "value": 0.0,
