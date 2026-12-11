@@ -1,10 +1,83 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T06:30:29+09:00",
+  "generated_at": "2026-12-12T06:35:32+09:00",
   "generated_by": "us_snapshot_0630",
   "market": "us",
   "trade_date": "2026-12-04",
-  "metrics": {},
+  "metrics": {
+    "us_comp_chg_pct": {
+      "value": -2.37,
+      "unit": "%",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/COMP",
+      "collected_at": "2026-12-12T00:58:09+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_comp_close": {
+      "value": 24186.78,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/COMP",
+      "collected_at": "2026-12-12T00:58:09+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_dji_chg_pct": {
+      "value": -0.77,
+      "unit": "%",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/.DJI",
+      "collected_at": "2026-12-12T00:58:09+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_dji_close": {
+      "value": 50760.79,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/.DJI",
+      "collected_at": "2026-12-12T00:58:09+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_sox_chg_pct": {
+      "value": -6.4,
+      "unit": "%",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/SOX",
+      "collected_at": "2026-12-12T00:58:09+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_sox_close": {
+      "value": 9362.48,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/SOX",
+      "collected_at": "2026-12-12T00:58:09+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_spx_chg_pct": {
+      "value": -1.47,
+      "unit": "%",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/SPX",
+      "collected_at": "2026-12-12T00:58:09+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_spx_close": {
+      "value": 7297.07,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/SPX",
+      "collected_at": "2026-12-12T00:58:09+09:00",
+      "is_final": true,
+      "revised_from": null
+    }
+  },
   "fred": {
     "fred_dfii10": {
       "value": 2.9,

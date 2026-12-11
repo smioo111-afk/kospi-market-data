@@ -70,6 +70,33 @@ raw URL: `https://raw.githubusercontent.com/<owner>/kospi-market-data/main/lates
 ```
 
 - `kr`·`us`는 최근 10거래일, 최신 날짜가 먼저.
+- 지수 일봉은 2024-12부터 DB에 있다 (2026-12-12 백필, ECOS 802Y001 종가·거래대금 대조).
+  latest.json `kr`에는 최근 10거래일만 나간다.
+
+#### `technicals` (지수 지표, export 때 DB 일봉으로 계산)
+
+```jsonc
+"technicals": {
+  "as_of": "2026-12-11",                 // KOSPI 종가가 있는 최신 거래일
+  "kospi": {                              // kosdaq·k200(KOSPI200 지수)도 같은 구조
+    "date": "2026-12-11", "close": 5064.32, "n_days": 490,   // 계산에 쓴 거래일 수
+    "ma20": …, "ma60": …, "ma120": …,    // 종가 단순이동평균
+    "low20": …, "high20": …, "low60": …, "high60": …,   // 최근 n거래일 저가 최저·고가 최고 (당일 포함)
+    "rsi14": …,                          // 와일더 평활
+    "macd": …, "macd_signal": …, "macd_hist": …,       // 12·26·9, EMA 시작값 = 단순평균
+    "bb_upper": …, "bb_mid": …, "bb_lower": …, "bb_pct_b": …,   // 20일 ± 2×모표준편차
+    "tr_pbmn": …, "tr_pbmn_ratio20": …,  // 당일 거래대금 ÷ 직전 20거래일 평균
+    "cb_next_session": {                  // 다음 거래일 서킷브레이커 가격 (kospi·kosdaq만)
+      "base_close": 5064.32, "l1_minus8": …, "l2_minus15": …, "l3_minus20": … }
+  }
+}
+```
+
+- 값이 모자라면 null. 가격·지표 소수 2자리, `bb_pct_b`·`tr_pbmn_ratio20` 3자리.
+- **`tr_pbmn_ratio20`의 당일 거래대금은 잠정치**다. 다음 날 재수집에서 보통 4~6% 올라
+  수정되므로, 당일 비율은 약 5% 낮게 나온다 (history 직전 레코드는 다음 날 갱신).
+- 서킷브레이커: 지수가 기준가(전일 종가) 대비 8%·15%·20% 이상 하락해 1분간 지속되면
+  1·2·3단계 발동. KRX 운영 규칙(발동 시각 제한 등)은 반영하지 않은 단순 가격이다.
 - 날짜 키: 한국 = 한국 영업일, 미국 = 미국 거래일(실행일 아님), FRED = 관측일.
 - 숫자는 반올림·단위 환산 없이 원본 그대로.
 
@@ -84,7 +111,10 @@ raw URL: `https://raw.githubusercontent.com/<owner>/kospi-market-data/main/lates
 ```
 
 - 갱신: 평일 16:50 실행(`market_snapshot_1650`)이 거래일로 끝난 뒤 1회. 같은 거래일 키는
-  덮어쓴다(확정치 반영). 지난 날짜 키는 다시 계산하지 않는다.
+  덮어쓴다(확정치 반영). 지난 날짜는 직전 2거래일의 국내 필드·지수 지표만
+  DB 수정치로 다시 쓴다(`kr_refreshed_at`).
+- 지수 지표 필드(`kospi_ma20` 등)는 2026-12-12에 추가됐다. 그 전 레코드는 추가 후 첫 16:50
+  실행이 그 거래일까지의 일봉으로 한 번 채웠다 (`kr_refreshed_at`은 바꾸지 않음).
 - 레코드를 만들지 않는 경우: 휴장일, KOSPI 수집 실패(휴장 판정 불가), 15:45·미국장·수동 실행.
 - 보존: 최근 120거래일. 파일이 1MB(1,000,000바이트)를 넘으면
   오래된 날짜부터 더 지운다 (수집기 로그에 WARNING).
@@ -115,6 +145,21 @@ raw URL: `https://raw.githubusercontent.com/<owner>/kospi-market-data/main/lates
 | `investor_prsn_kospi` | 백만원 | KOSPI 개인 순매수 금액 |
 | `investor_frgn_kosdaq` | 백만원 | KOSDAQ 외국인 순매수 금액 |
 | `frgn_futures_net_all_amt` | 백만원 | 외국인 KOSPI200 선물 순매수 금액 (전 월물, **검증 미완료**) |
+| `kospi_ma20` | pt | KOSPI 종가 20일 단순이동평균 |
+| `kospi_ma60` | pt | KOSPI 종가 60일 단순이동평균 |
+| `kospi_ma120` | pt | KOSPI 종가 120일 단순이동평균 |
+| `kospi_rsi14` | 0~100 | KOSPI RSI(14, 와일더 평활) |
+| `kospi_tr_pbmn_ratio20` | 배 | KOSPI 당일 거래대금 ÷ 직전 20거래일 평균 (당일 잠정치라 약 5% 낮게 나옴, 다음 날 갱신) |
+| `kosdaq_ma20` | pt | KOSDAQ 종가 20일 단순이동평균 |
+| `kosdaq_ma60` | pt | KOSDAQ 종가 60일 단순이동평균 |
+| `kosdaq_ma120` | pt | KOSDAQ 종가 120일 단순이동평균 |
+| `kosdaq_rsi14` | 0~100 | KOSDAQ RSI(14, 와일더 평활) |
+| `kosdaq_tr_pbmn_ratio20` | 배 | KOSDAQ 당일 거래대금 ÷ 직전 20거래일 평균 (당일 잠정치라 약 5% 낮게 나옴, 다음 날 갱신) |
+| `k200_ma20` | pt | KOSPI200 지수(현물) 종가 20일 단순이동평균 |
+| `k200_ma60` | pt | KOSPI200 지수(현물) 종가 60일 단순이동평균 |
+| `k200_ma120` | pt | KOSPI200 지수(현물) 종가 120일 단순이동평균 |
+| `k200_rsi14` | 0~100 | KOSPI200 지수(현물) RSI(14, 와일더 평활) |
+| `k200_tr_pbmn_ratio20` | 배 | KOSPI200 지수(현물) 당일 거래대금 ÷ 직전 20거래일 평균 (당일 잠정치라 약 5% 낮게 나옴, 다음 날 갱신) |
 | `k200f_night_session_date` | 날짜 | 이 거래일 06:00에 끝난 야간선물 세션의 시작일 = 직전 한국 거래일 |
 | `k200f_night_close` | pt | 그 세션 근월물 종가 (없으면 null, 더 오래된 세션으로 대체하지 않음) |
 | `k200f_night_ref_close` | pt | 같은 계약의 세션 시작일 주간 종가 (야간 기준가) |
@@ -148,7 +193,7 @@ raw URL: `https://raw.githubusercontent.com/<owner>/kospi-market-data/main/lates
 | `kr_refreshed_at` | ISO8601 KST | 국내 필드(국내·수급)를 다음 2거래일 16:50 실행이 DB 수정치(다음 날 재수집 확정값)로 다시 쓴 시각. 그 외 필드는 처음 쓴 그대로. 갱신 없으면 null |
 | `run_generated_at` | ISO8601 KST | 이 레코드를 쓴 16:50 실행 시각. 소급분은 null(실행 기록 없음) |
 | `run_failed_metrics` | list | 그 실행에서 수집 실패한 metric 전체 (history 밖 metric 포함). 소급분은 null |
-| `run_null_metrics` | list | 이 레코드에서 값이 null인 데이터 필드 (`credit_*`·`run_*`·야간 세션일·수집 시각, 소급분의 정책상 null인 FRED 계열 제외) |
+| `run_null_metrics` | list | 이 레코드에서 값이 null인 데이터 필드 (`credit_*`·`run_*`·야간 세션일·수집 시각, 지수 지표(`*_ma*`·`*_rsi14`·`*_tr_pbmn_ratio20`), 소급분의 정책상 null인 FRED 계열 제외) |
 
 ## 갱신 시각 (KST)
 
@@ -175,11 +220,19 @@ raw URL: `https://raw.githubusercontent.com/<owner>/kospi-market-data/main/lates
 | `kospi_high` | pt | KIS FHPUP02120000/0001 | KOSPI 고가 |
 | `kospi_low` | pt | KIS FHPUP02120000/0001 | KOSPI 저가 |
 | `kospi_tr_pbmn` | 백만원 | KIS FHPUP02120000/0001 | KOSPI 거래대금 |
+| `kospi_open` | pt | KIS FHPUP02120000/0001 | KOSPI 시가 |
 | `kosdaq_close` | pt | KIS FHPUP02120000/1001 | KOSDAQ 종가 |
 | `kosdaq_chg_pct` | % | KIS FHPUP02120000/1001 | KOSDAQ 전일 대비 등락률 |
 | `kosdaq_high` | pt | KIS FHPUP02120000/1001 | KOSDAQ 고가 |
 | `kosdaq_low` | pt | KIS FHPUP02120000/1001 | KOSDAQ 저가 |
 | `kosdaq_tr_pbmn` | 백만원 | KIS FHPUP02120000/1001 | KOSDAQ 거래대금 |
+| `kosdaq_open` | pt | KIS FHPUP02120000/1001 | KOSDAQ 시가 |
+| `k200_close` | pt | KIS FHPUP02120000/2001 | KOSPI200 지수(현물) 종가 |
+| `k200_chg_pct` | % | KIS FHPUP02120000/2001 | KOSPI200 지수 등락률 |
+| `k200_high` | pt | KIS FHPUP02120000/2001 | KOSPI200 지수 고가 |
+| `k200_low` | pt | KIS FHPUP02120000/2001 | KOSPI200 지수 저가 |
+| `k200_tr_pbmn` | 백만원 | KIS FHPUP02120000/2001 | KOSPI200 구성종목 거래대금 |
+| `k200_open` | pt | KIS FHPUP02120000/2001 | KOSPI200 지수 시가 |
 | `vkospi` | pt | KIS FHPUP02120000/0503 | 변동성지수 종가 |
 | `adv_count` | 종목 | KIS FHPUP02100000/0001 | KOSPI 상승 종목 수 (당일만, 재수집 없음) |
 | `dec_count` | 종목 | KIS FHPUP02100000/0001 | KOSPI 하락 종목 수 (당일만) |

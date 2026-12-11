@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T06:35:30+09:00",
+  "generated_at": "2026-12-12T06:35:32+09:00",
   "generated_by": "us_snapshot_0630",
   "market": "kr",
   "trade_date": "2026-12-04",
@@ -77,6 +77,60 @@
       "is_final": true,
       "revised_from": null
     },
+    "k200_chg_pct": {
+      "value": -5.26,
+      "unit": "%",
+      "source": "KIS",
+      "tr_code": "FHPUP02120000/2001",
+      "collected_at": "2026-12-12T00:27:17+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "k200_close": {
+      "value": 812.65,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHPUP02120000/2001",
+      "collected_at": "2026-12-12T00:27:17+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "k200_high": {
+      "value": 887.72,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHPUP02120000/2001",
+      "collected_at": "2026-12-12T00:27:17+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "k200_low": {
+      "value": 810.25,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHPUP02120000/2001",
+      "collected_at": "2026-12-12T00:27:17+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "k200_open": {
+      "value": 875.36,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHPUP02120000/2001",
+      "collected_at": "2026-12-12T00:27:17+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "k200_tr_pbmn": {
+      "value": 23523825.0,
+      "unit": "백만원",
+      "source": "KIS",
+      "tr_code": "FHPUP02120000/2001",
+      "collected_at": "2026-12-12T00:27:17+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
     "kosdaq_chg_pct": {
       "value": -5.92,
       "unit": "%",
@@ -110,6 +164,15 @@
       "source": "KIS",
       "tr_code": "FHPUP02120000/1001",
       "collected_at": "2026-12-08T15:45:00+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "kosdaq_open": {
+      "value": 758.77,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHPUP02120000/1001",
+      "collected_at": "2026-12-12T00:27:17+09:00",
       "is_final": true,
       "revised_from": null
     },
@@ -155,6 +218,15 @@
       "source": "KIS",
       "tr_code": "FHPUP02120000/0001",
       "collected_at": "2026-12-08T15:45:00+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "kospi_open": {
+      "value": 5619.51,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHPUP02120000/0001",
+      "collected_at": "2026-12-12T00:27:17+09:00",
       "is_final": true,
       "revised_from": null
     },
