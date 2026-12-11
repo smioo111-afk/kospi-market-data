@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T06:30:35+09:00",
-  "generated_by": "us_snapshot_0630",
+  "generated_at": "2026-12-12T08:30:38+09:00",
+  "generated_by": "us_snapshot_0830",
   "market": "us",
   "trade_date": "2026-12-07",
   "metrics": {
@@ -41,6 +41,33 @@
       "is_final": true,
       "revised_from": null
     },
+    "us_comp_high": {
+      "value": 23971.64,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/COMP",
+      "collected_at": "2026-12-12T00:59:39+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_comp_low": {
+      "value": 23720.3,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/COMP",
+      "collected_at": "2026-12-12T00:59:39+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_comp_open": {
+      "value": 23908.5,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/COMP",
+      "collected_at": "2026-12-12T00:59:39+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
     "us_crwv_chg_pct": {
       "value": -5.65,
       "unit": "%",
@@ -74,6 +101,33 @@
       "source": "KIS",
       "tr_code": "FHKST03030100/.DJI",
       "collected_at": "2026-12-08T10:58:58+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_dji_high": {
+      "value": 50905.92,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/.DJI",
+      "collected_at": "2026-12-12T00:59:39+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_dji_low": {
+      "value": 50322.21,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/.DJI",
+      "collected_at": "2026-12-12T00:59:39+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_dji_open": {
+      "value": 50808.52,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/.DJI",
+      "collected_at": "2026-12-12T00:59:39+09:00",
       "is_final": true,
       "revised_from": null
     },
@@ -239,6 +293,33 @@
       "is_final": true,
       "revised_from": null
     },
+    "us_sox_high": {
+      "value": 9056.93,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/SOX",
+      "collected_at": "2026-12-12T00:59:39+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_sox_low": {
+      "value": 8835.48,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/SOX",
+      "collected_at": "2026-12-12T00:59:39+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_sox_open": {
+      "value": 8993.27,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/SOX",
+      "collected_at": "2026-12-12T00:59:39+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
     "us_spx_chg_pct": {
       "value": -1.02,
       "unit": "%",
@@ -254,6 +335,33 @@
       "source": "KIS",
       "tr_code": "FHKST03030100/SPX",
       "collected_at": "2026-12-08T10:58:58+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_spx_high": {
+      "value": 7265.63,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/SPX",
+      "collected_at": "2026-12-12T00:59:39+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_spx_low": {
+      "value": 7200.67,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/SPX",
+      "collected_at": "2026-12-12T00:59:39+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "us_spx_open": {
+      "value": 7259.1,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKST03030100/SPX",
+      "collected_at": "2026-12-12T00:59:39+09:00",
       "is_final": true,
       "revised_from": null
     },

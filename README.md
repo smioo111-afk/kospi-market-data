@@ -97,6 +97,12 @@ raw URL: `https://raw.githubusercontent.com/<owner>/kospi-market-data/main/lates
   수정되므로, 당일 비율은 약 5% 낮게 나온다 (history 직전 레코드는 다음 날 갱신).
 - 서킷브레이커: 지수가 기준가(전일 종가) 대비 8%·15%·20% 이상 하락해 1분간 지속되면
   1·2·3단계 발동. KRX 운영 규칙(발동 시각 제한 등)은 반영하지 않은 단순 가격이다.
+- **미국 지수** `spx`(S&P500)·`comp`(나스닥종합)·`dji`(다우)·`sox`(필라델피아반도체):
+  같은 구조에 이동평균 `ma20`·`ma50`·`ma60`·`ma120`·`ma200`. `tr_pbmn*` 없음(KIS 해외지수
+  거래량 0). `date` = 그 지수 종가가 있는 최신 미국 거래일 (지수마다 다를 수 있음, 다우 지연 등).
+  `spx`만 `cb_next_session` = S&P500 시장 전체 서킷브레이커 `l1_minus7`·`l2_minus13`·
+  `l3_minus20` (최근 종가 × 0.93/0.87/0.80). 일봉은 2024-12부터 (FRED SP500·NASDAQCOM·DJIA
+  종가와 대조해 백필, SOX는 FRED 없음).
 - 날짜 키: 한국 = 한국 영업일, 미국 = 미국 거래일(실행일 아님), FRED = 관측일.
 - 숫자는 반올림·단위 환산 없이 원본 그대로.
 
@@ -177,6 +183,12 @@ raw URL: `https://raw.githubusercontent.com/<owner>/kospi-market-data/main/lates
 | `us_lqd_chg_pct` | % | LQD(투자등급 회사채 ETF) 등락률 (us_ref_date 세션) |
 | `us_vix_close` | pt | VIX(Cboe 변동성지수, 16:15 ET 최종값) 종가 (us_ref_date 세션) |
 | `us_vix_chg_pct` | % | VIX(Cboe 변동성지수, 16:15 ET 최종값) 등락률 (us_ref_date 세션) |
+| `us_spx_ma50` | pt | S&P500 종가 50일 단순이동평균 (us_ref_date 세션 기준, 그날 종가 없으면 null) |
+| `us_spx_ma200` | pt | S&P500 종가 200일 단순이동평균 (us_ref_date 세션 기준, 그날 종가 없으면 null) |
+| `us_spx_rsi14` | 0~100 | S&P500 RSI(14, 와일더 평활) (us_ref_date 세션 기준, 그날 종가 없으면 null) |
+| `us_comp_ma50` | pt | 나스닥종합 종가 50일 단순이동평균 (us_ref_date 세션 기준, 그날 종가 없으면 null) |
+| `us_comp_ma200` | pt | 나스닥종합 종가 200일 단순이동평균 (us_ref_date 세션 기준, 그날 종가 없으면 null) |
+| `us_comp_rsi14` | 0~100 | 나스닥종합 RSI(14, 와일더 평활) (us_ref_date 세션 기준, 그날 종가 없으면 null) |
 | `hy_oas_value` | % | ICE BofA US High Yield OAS — 그날 16:50 실행 시점 DB의 관측일 ≤ us_ref_date 중 최신 값 (소급분은 null) |
 | `hy_oas_obs_date` | 날짜 | `hy_oas_value`의 FRED 관측일 |
 | `ig_oas_value` | % | ICE BofA US Corporate (IG) OAS — 그날 16:50 실행 시점 DB의 관측일 ≤ us_ref_date 중 최신 값 (소급분은 null) |
@@ -264,12 +276,24 @@ raw URL: `https://raw.githubusercontent.com/<owner>/kospi-market-data/main/lates
 |---|---|---|---|
 | `us_comp_close` | pt | KIS FHKST03030100/COMP | 나스닥종합 종가 |
 | `us_comp_chg_pct` | % | KIS FHKST03030100/COMP | 나스닥종합 등락률 |
+| `us_comp_open` | pt | KIS FHKST03030100/COMP | 나스닥종합 시가 (2024-12부터 백필, FRED 종가 대조) |
+| `us_comp_high` | pt | KIS FHKST03030100/COMP | 나스닥종합 고가 (2024-12부터 백필, FRED 종가 대조) |
+| `us_comp_low` | pt | KIS FHKST03030100/COMP | 나스닥종합 저가 (2024-12부터 백필, FRED 종가 대조) |
 | `us_spx_close` | pt | KIS FHKST03030100/SPX | S&P500 종가 |
 | `us_spx_chg_pct` | % | KIS FHKST03030100/SPX | S&P500 등락률 |
+| `us_spx_open` | pt | KIS FHKST03030100/SPX | S&P500 시가 (2024-12부터 백필, FRED 종가 대조) |
+| `us_spx_high` | pt | KIS FHKST03030100/SPX | S&P500 고가 (2024-12부터 백필, FRED 종가 대조) |
+| `us_spx_low` | pt | KIS FHKST03030100/SPX | S&P500 저가 (2024-12부터 백필, FRED 종가 대조) |
 | `us_dji_close` | pt | KIS FHKST03030100/.DJI | 다우 종가 |
 | `us_dji_chg_pct` | % | KIS FHKST03030100/.DJI | 다우 등락률 |
+| `us_dji_open` | pt | KIS FHKST03030100/.DJI | 다우 시가 (2024-12부터 백필, FRED 종가 대조) |
+| `us_dji_high` | pt | KIS FHKST03030100/.DJI | 다우 고가 (2024-12부터 백필, FRED 종가 대조) |
+| `us_dji_low` | pt | KIS FHKST03030100/.DJI | 다우 저가 (2024-12부터 백필, FRED 종가 대조) |
 | `us_sox_close` | pt | KIS FHKST03030100/SOX | 필라델피아반도체 종가 |
 | `us_sox_chg_pct` | % | KIS FHKST03030100/SOX | 필라델피아반도체 등락률 |
+| `us_sox_open` | pt | KIS FHKST03030100/SOX | 필라델피아반도체 시가 (2024-12부터 백필, FRED 종가 대조) |
+| `us_sox_high` | pt | KIS FHKST03030100/SOX | 필라델피아반도체 고가 (2024-12부터 백필, FRED 종가 대조) |
+| `us_sox_low` | pt | KIS FHKST03030100/SOX | 필라델피아반도체 저가 (2024-12부터 백필, FRED 종가 대조) |
 | `us_vix_close` | pt | KIS FHKST03030100/VIX | VIX(Cboe 변동성지수, 16:15 ET 최종값) 종가 |
 | `us_vix_chg_pct` | % | KIS FHKST03030100/VIX | VIX(Cboe 변동성지수, 16:15 ET 최종값) 등락률 |
 | `us_{sym}_close` | USD | KIS HHDFS76240000 | 종목·ETF 종가 (tr_code 끝 = 거래소 NAS/NYS/AMS) |
