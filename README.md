@@ -117,8 +117,8 @@ raw URL: `https://raw.githubusercontent.com/<owner>/kospi-market-data/main/lates
 ```
 
 - 갱신: 평일 16:50 실행(`market_snapshot_1650`)이 거래일로 끝난 뒤 1회. 같은 거래일 키는
-  덮어쓴다(확정치 반영). 지난 날짜는 직전 2거래일의 국내 필드·지수 지표만
-  DB 수정치로 다시 쓴다(`kr_refreshed_at`).
+  덮어쓴다(확정치 반영). 지난 날짜는 매 실행 전 레코드의 국내 필드·지수 지표를 DB와
+  대조해 달라진 레코드만 DB 수정치로 다시 쓴다(`kr_refreshed_at`).
 - 지수 지표 필드(`kospi_ma20` 등)는 2026-12-12에 추가됐다. 그 전 레코드는 추가 후 첫 16:50
   실행이 그 거래일까지의 일봉으로 한 번 채웠다 (`kr_refreshed_at`은 바꾸지 않음).
 - 레코드를 만들지 않는 경우: 휴장일, KOSPI 수집 실패(휴장 판정 불가), 15:45·미국장·수동 실행.
@@ -202,7 +202,7 @@ raw URL: `https://raw.githubusercontent.com/<owner>/kospi-market-data/main/lates
 | `credit_data_lag_sessions` | 거래일 (정수) | `hy_oas_obs_date`부터 `us_ref_date`까지의 미국 거래일 수 (같으면 0). `runs.us_last.us_calendar`로 셀 수 없으면 null. FRED는 관측일 D를 D+1 미국 영업일 오전에 공표하므로 16:50 기준 평소 값은 1 |
 | `credit_proxy_hyg_minus_ief_pp` | %p | `us_hyg_chg_pct` − `us_ief_chg_pct` (us_ref_date 세션). **ETF 가격 기반 프록시이며 스프레드가 아니다**. 음수 = 하이일드가 국채보다 약함(신용 악화 방향). 하나라도 null이면 null. 소수 6자리 반올림 |
 | `backfilled` | bool | true = 그날 16:50 실행이 아니라 나중에 소급 입력한 레코드. 이 경우 FRED 계열(`hy_oas_*`·`ig_oas_*`·`dgs10_*`·`dfii10_*`·`usd_broad_*`·`credit_data_lag_sessions`)은 그 시점 공표값을 알 수 없어 모두 null. 국내·미국 KIS 필드는 확정 종가라 유지. false = 그날 16:50 실행이 쓴 point-in-time 기록 |
-| `kr_refreshed_at` | ISO8601 KST | 국내 필드(국내·수급)를 다음 2거래일 16:50 실행이 DB 수정치(다음 날 재수집 확정값)로 다시 쓴 시각. 그 외 필드는 처음 쓴 그대로. 갱신 없으면 null |
+| `kr_refreshed_at` | ISO8601 KST | 국내 필드(국내·수급)를 이후 16:50 실행이 DB 수정치(다음 날 재수집 확정값, 출처 정정 등)로 다시 쓴 마지막 시각. 그 외 필드는 처음 쓴 그대로. 갱신 없으면 null |
 | `run_generated_at` | ISO8601 KST | 이 레코드를 쓴 16:50 실행 시각. 소급분은 null(실행 기록 없음) |
 | `run_failed_metrics` | list | 그 실행에서 수집 실패한 metric 전체 (history 밖 metric 포함). 소급분은 null |
 | `run_null_metrics` | list | 이 레코드에서 값이 null인 데이터 필드 (`credit_*`·`run_*`·야간 세션일·수집 시각, 지수 지표(`*_ma*`·`*_rsi14`·`*_tr_pbmn_ratio20`), 소급분의 정책상 null인 FRED 계열 제외) |

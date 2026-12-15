@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T16:50:20+09:00",
-  "generated_by": "market_snapshot_1650",
+  "generated_at": "2026-12-16T06:35:29+09:00",
+  "generated_by": "us_snapshot_0630",
   "market": "kr",
   "trade_date": "2026-12-15",
   "metrics": {
@@ -156,6 +156,51 @@
       "tr_code": "FHKIF03020100/A01703",
       "collected_at": "2026-12-15T16:50:00+09:00",
       "is_final": false,
+      "revised_from": null
+    },
+    "k200f_night_close": {
+      "value": 748.15,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKIF03020100/CM/A01703",
+      "collected_at": "2026-12-16T06:30:00+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "k200f_night_high": {
+      "value": 766.65,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKIF03020100/CM/A01703",
+      "collected_at": "2026-12-16T06:30:00+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "k200f_night_low": {
+      "value": 748.15,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKIF03020100/CM/A01703",
+      "collected_at": "2026-12-16T06:30:00+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "k200f_night_ref_close": {
+      "value": 760.2,
+      "unit": "pt",
+      "source": "KIS",
+      "tr_code": "FHKIF03020100/F/A01703",
+      "collected_at": "2026-12-16T06:30:00+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "k200f_night_vol": {
+      "value": 25951.0,
+      "unit": "계약",
+      "source": "KIS",
+      "tr_code": "FHKIF03020100/CM/A01703",
+      "collected_at": "2026-12-16T06:30:00+09:00",
+      "is_final": true,
       "revised_from": null
     },
     "kosdaq_chg_pct": {

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T06:35:29+09:00",
+  "generated_at": "2026-12-16T06:35:29+09:00",
   "generated_by": "us_snapshot_0630",
   "market": "us",
   "trade_date": "2026-12-11",
@@ -625,7 +625,7 @@
       "source": "FRED",
       "tr_code": "FRED/DFII10",
       "collected_at": "2026-12-15T06:30:00+09:00",
-      "is_final": false,
+      "is_final": true,
       "revised_from": null
     },
     "fred_dgs10": {
@@ -634,7 +634,7 @@
       "source": "FRED",
       "tr_code": "FRED/DGS10",
       "collected_at": "2026-12-15T06:30:00+09:00",
-      "is_final": false,
+      "is_final": true,
       "revised_from": null
     },
     "fred_hy_oas": {
@@ -643,7 +643,7 @@
       "source": "FRED",
       "tr_code": "FRED/BAMLH0A0HYM2",
       "collected_at": "2026-12-15T06:30:00+09:00",
-      "is_final": false,
+      "is_final": true,
       "revised_from": null
     },
     "fred_ig_oas": {
@@ -652,7 +652,7 @@
       "source": "FRED",
       "tr_code": "FRED/BAMLC0A0CM",
       "collected_at": "2026-12-15T06:30:00+09:00",
-      "is_final": false,
+      "is_final": true,
       "revised_from": null
     },
     "fred_usd_broad": {
