@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T16:50:20+09:00",
-  "generated_by": "market_snapshot_1650",
+  "generated_at": "2026-12-17T06:35:29+09:00",
+  "generated_by": "us_snapshot_0630",
   "market": "us",
   "trade_date": "2026-12-15",
   "metrics": {
@@ -132,13 +132,13 @@
       "revised_from": null
     },
     "us_ewy_chg_pct": {
-      "value": -14.45,
+      "value": -3.3,
       "unit": "%",
       "source": "KIS",
       "tr_code": "HHDFS76240000/AMS",
       "collected_at": "2026-12-16T16:50:09+09:00",
       "is_final": true,
-      "revised_from": -14.52
+      "revised_from": -14.45
     },
     "us_ewy_close": {
       "value": 119.32,
@@ -618,5 +618,42 @@
       "revised_from": null
     }
   },
-  "fred": {}
+  "fred": {
+    "fred_dfii10": {
+      "value": 2.77,
+      "unit": "%",
+      "source": "FRED",
+      "tr_code": "FRED/DFII10",
+      "collected_at": "2026-12-17T06:30:00+09:00",
+      "is_final": false,
+      "revised_from": null
+    },
+    "fred_dgs10": {
+      "value": 4.84,
+      "unit": "%",
+      "source": "FRED",
+      "tr_code": "FRED/DGS10",
+      "collected_at": "2026-12-17T06:30:00+09:00",
+      "is_final": false,
+      "revised_from": null
+    },
+    "fred_hy_oas": {
+      "value": 3.91,
+      "unit": "%",
+      "source": "FRED",
+      "tr_code": "FRED/BAMLH0A0HYM2",
+      "collected_at": "2026-12-17T06:30:00+09:00",
+      "is_final": false,
+      "revised_from": null
+    },
+    "fred_ig_oas": {
+      "value": 1.03,
+      "unit": "%",
+      "source": "FRED",
+      "tr_code": "FRED/BAMLC0A0CM",
+      "collected_at": "2026-12-17T06:30:00+09:00",
+      "is_final": false,
+      "revised_from": null
+    }
+  }
 }

@@ -297,7 +297,7 @@ raw URL: `https://raw.githubusercontent.com/<owner>/kospi-market-data/main/lates
 | `us_vix_close` | pt | KIS FHKST03030100/VIX | VIX(Cboe 변동성지수, 16:15 ET 최종값) 종가 |
 | `us_vix_chg_pct` | % | KIS FHKST03030100/VIX | VIX(Cboe 변동성지수, 16:15 ET 최종값) 등락률 |
 | `us_{sym}_close` | USD | KIS HHDFS76240000 | 종목·ETF 종가 (tr_code 끝 = 거래소 NAS/NYS/AMS) |
-| `us_{sym}_chg_pct` | % | KIS HHDFS76240000 | 등락률 |
+| `us_{sym}_chg_pct` | % | KIS HHDFS76240000 | 등락률 (배당·분배 반영: 종가 ÷ 배당락·분배락 조정 전일 종가 − 1. 종가 자체는 원가) |
 
 `{sym}`: nvda, avgo, mu, crwv, tsm, orcl, xlk, xle, xlf, xlv, xly, xlp, xli, xlb, xlu, xlre, xlc, ewy, spy, rsp, hyg, lqd, ief.
 
