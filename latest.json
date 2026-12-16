@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T15:45:10+09:00",
-  "generated_by": "market_snapshot_1545",
+  "generated_at": "2026-12-16T16:50:20+09:00",
+  "generated_by": "market_snapshot_1650",
   "kr": {
     "2026-12-16": {
       "adv_count": {
@@ -9,7 +9,7 @@
         "unit": "종목",
         "source": "KIS",
         "tr_code": "FHPUP02100000/0001",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -18,79 +18,79 @@
         "unit": "종목",
         "source": "KIS",
         "tr_code": "FHPUP02100000/0001",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
       "frgn_futures_net_all_amt": {
-        "value": 408084.0,
+        "value": 291309.0,
         "unit": "백만원",
         "source": "KIS",
         "tr_code": "FHPTJ04040000/K2I",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
       "frgn_futures_net_all_qty": {
-        "value": 2157.0,
+        "value": 1544.0,
         "unit": "계약",
         "source": "KIS",
         "tr_code": "FHPTJ04040000/K2I",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
       "investor_frgn_kosdaq": {
-        "value": -313168.0,
+        "value": -314022.0,
         "unit": "백만원",
         "source": "KIS",
         "tr_code": "FHPTJ04040000/KSQ",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
       "investor_frgn_kospi": {
-        "value": -941815.0,
+        "value": -937854.0,
         "unit": "백만원",
         "source": "KIS",
         "tr_code": "FHPTJ04040000/KSP",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
       "investor_orgn_kosdaq": {
-        "value": -53550.0,
+        "value": -53451.0,
         "unit": "백만원",
         "source": "KIS",
         "tr_code": "FHPTJ04040000/KSQ",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
       "investor_orgn_kospi": {
-        "value": 215648.0,
+        "value": 214867.0,
         "unit": "백만원",
         "source": "KIS",
         "tr_code": "FHPTJ04040000/KSP",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
       "investor_prsn_kosdaq": {
-        "value": 357007.0,
+        "value": 359674.0,
         "unit": "백만원",
         "source": "KIS",
         "tr_code": "FHPTJ04040000/KSQ",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
       "investor_prsn_kospi": {
-        "value": -198082.0,
+        "value": -201361.0,
         "unit": "백만원",
         "source": "KIS",
         "tr_code": "FHPTJ04040000/KSP",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -99,7 +99,7 @@
         "unit": "%",
         "source": "KIS",
         "tr_code": "FHPUP02120000/2001",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -108,7 +108,7 @@
         "unit": "pt",
         "source": "KIS",
         "tr_code": "FHPUP02120000/2001",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -117,7 +117,7 @@
         "unit": "pt",
         "source": "KIS",
         "tr_code": "FHPUP02120000/2001",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -126,7 +126,7 @@
         "unit": "pt",
         "source": "KIS",
         "tr_code": "FHPUP02120000/2001",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -135,7 +135,7 @@
         "unit": "pt",
         "source": "KIS",
         "tr_code": "FHPUP02120000/2001",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -144,7 +144,7 @@
         "unit": "백만원",
         "source": "KIS",
         "tr_code": "FHPUP02120000/2001",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -153,7 +153,7 @@
         "unit": "pt",
         "source": "KIS",
         "tr_code": "FHKIF03020100/A01703",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -162,7 +162,7 @@
         "unit": "%",
         "source": "KIS",
         "tr_code": "FHPUP02120000/1001",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -171,7 +171,7 @@
         "unit": "pt",
         "source": "KIS",
         "tr_code": "FHPUP02120000/1001",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -180,7 +180,7 @@
         "unit": "pt",
         "source": "KIS",
         "tr_code": "FHPUP02120000/1001",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -189,7 +189,7 @@
         "unit": "pt",
         "source": "KIS",
         "tr_code": "FHPUP02120000/1001",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -198,7 +198,7 @@
         "unit": "pt",
         "source": "KIS",
         "tr_code": "FHPUP02120000/1001",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -207,7 +207,7 @@
         "unit": "백만원",
         "source": "KIS",
         "tr_code": "FHPUP02120000/1001",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -216,7 +216,7 @@
         "unit": "%",
         "source": "KIS",
         "tr_code": "FHPUP02120000/0001",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -225,7 +225,7 @@
         "unit": "pt",
         "source": "KIS",
         "tr_code": "FHPUP02120000/0001",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -234,7 +234,7 @@
         "unit": "pt",
         "source": "KIS",
         "tr_code": "FHPUP02120000/0001",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -243,7 +243,7 @@
         "unit": "pt",
         "source": "KIS",
         "tr_code": "FHPUP02120000/0001",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -252,7 +252,7 @@
         "unit": "pt",
         "source": "KIS",
         "tr_code": "FHPUP02120000/0001",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -261,25 +261,25 @@
         "unit": "백만원",
         "source": "KIS",
         "tr_code": "FHPUP02120000/0001",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
       "ktb10y": {
-        "value": 3.571,
+        "value": 3.573,
         "unit": "%",
         "source": "ECOS",
-        "tr_code": "FHKST03030100/Y0106",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "tr_code": "817Y002/010210000",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
       "ktb3y": {
-        "value": 3.497,
+        "value": 3.475,
         "unit": "%",
         "source": "ECOS",
-        "tr_code": "FHKST03030100/Y0101",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "tr_code": "817Y002/010200000",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -288,7 +288,7 @@
         "unit": "종목",
         "source": "KIS",
         "tr_code": "FHPUP02100000/0001",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -297,7 +297,7 @@
         "unit": "종목",
         "source": "KIS",
         "tr_code": "FHPUP02100000/0001",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -306,16 +306,16 @@
         "unit": "종목",
         "source": "KIS",
         "tr_code": "FHPUP02100000/0001",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
       "usdkrw_1530": {
-        "value": null,
+        "value": 1350.0,
         "unit": "원",
         "source": "ECOS",
         "tr_code": "731Y003/0000003",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       },
@@ -324,7 +324,7 @@
         "unit": "pt",
         "source": "KIS",
         "tr_code": "FHPUP02120000/0503",
-        "collected_at": "2026-12-16T15:45:00+09:00",
+        "collected_at": "2026-12-16T16:50:00+09:00",
         "is_final": false,
         "revised_from": null
       }
@@ -3294,22 +3294,22 @@
   "us": {
     "2026-12-15": {
       "us_avgo_chg_pct": {
-        "value": 0.5,
+        "value": 0.53,
         "unit": "%",
         "source": "KIS",
-        "tr_code": "HHDFS76950200/NAS/1600",
-        "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
-        "revised_from": null
+        "tr_code": "HHDFS76240000/NAS",
+        "collected_at": "2026-12-16T16:50:09+09:00",
+        "is_final": true,
+        "revised_from": 0.5
       },
       "us_avgo_close": {
-        "value": 349.87,
+        "value": 349.95,
         "unit": "USD",
         "source": "KIS",
-        "tr_code": "HHDFS76950200/NAS/1600",
-        "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
-        "revised_from": null
+        "tr_code": "HHDFS76240000/NAS",
+        "collected_at": "2026-12-16T16:50:09+09:00",
+        "is_final": true,
+        "revised_from": 349.87
       },
       "us_comp_chg_pct": {
         "value": -0.87,
@@ -3362,7 +3362,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/NAS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_crwv_close": {
@@ -3371,7 +3371,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/NAS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_dji_chg_pct": {
@@ -3420,22 +3420,22 @@
         "revised_from": null
       },
       "us_ewy_chg_pct": {
-        "value": -14.52,
+        "value": -14.45,
         "unit": "%",
         "source": "KIS",
-        "tr_code": "HHDFS76950200/AMS/1600",
-        "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
-        "revised_from": null
+        "tr_code": "HHDFS76240000/AMS",
+        "collected_at": "2026-12-16T16:50:09+09:00",
+        "is_final": true,
+        "revised_from": -14.52
       },
       "us_ewy_close": {
-        "value": 119.22,
+        "value": 119.32,
         "unit": "USD",
         "source": "KIS",
-        "tr_code": "HHDFS76950200/AMS/1600",
-        "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
-        "revised_from": null
+        "tr_code": "HHDFS76240000/AMS",
+        "collected_at": "2026-12-16T16:50:09+09:00",
+        "is_final": true,
+        "revised_from": 119.22
       },
       "us_hyg_chg_pct": {
         "value": -0.04,
@@ -3443,7 +3443,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_hyg_close": {
@@ -3452,7 +3452,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_ief_chg_pct": {
@@ -3461,7 +3461,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/NAS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_ief_close": {
@@ -3470,7 +3470,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/NAS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_lqd_chg_pct": {
@@ -3479,7 +3479,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_lqd_close": {
@@ -3488,7 +3488,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_mu_chg_pct": {
@@ -3497,7 +3497,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/NAS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_mu_close": {
@@ -3506,44 +3506,44 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/NAS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_nvda_chg_pct": {
-        "value": -3.65,
+        "value": -3.56,
         "unit": "%",
         "source": "KIS",
-        "tr_code": "HHDFS76950200/NAS/1600",
-        "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
-        "revised_from": null
+        "tr_code": "HHDFS76240000/NAS",
+        "collected_at": "2026-12-16T16:50:09+09:00",
+        "is_final": true,
+        "revised_from": -3.65
       },
       "us_nvda_close": {
-        "value": 119.11,
+        "value": 119.22,
         "unit": "USD",
         "source": "KIS",
-        "tr_code": "HHDFS76950200/NAS/1600",
-        "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
-        "revised_from": null
+        "tr_code": "HHDFS76240000/NAS",
+        "collected_at": "2026-12-16T16:50:09+09:00",
+        "is_final": true,
+        "revised_from": 119.11
       },
       "us_orcl_chg_pct": {
-        "value": 9.63,
+        "value": 9.86,
         "unit": "%",
         "source": "KIS",
-        "tr_code": "HHDFS76950200/NYS/1600",
-        "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
-        "revised_from": null
+        "tr_code": "HHDFS76240000/NYS",
+        "collected_at": "2026-12-16T16:50:09+09:00",
+        "is_final": true,
+        "revised_from": 9.63
       },
       "us_orcl_close": {
-        "value": 108.1,
+        "value": 108.32,
         "unit": "USD",
         "source": "KIS",
-        "tr_code": "HHDFS76950200/NYS/1600",
-        "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
-        "revised_from": null
+        "tr_code": "HHDFS76240000/NYS",
+        "collected_at": "2026-12-16T16:50:09+09:00",
+        "is_final": true,
+        "revised_from": 108.1
       },
       "us_rsp_chg_pct": {
         "value": -1.33,
@@ -3551,7 +3551,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_rsp_close": {
@@ -3560,7 +3560,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_sox_chg_pct": {
@@ -3654,22 +3654,22 @@
         "revised_from": null
       },
       "us_spy_chg_pct": {
-        "value": -1.28,
+        "value": -1.27,
         "unit": "%",
         "source": "KIS",
-        "tr_code": "HHDFS76950200/AMS/1600",
-        "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
-        "revised_from": null
+        "tr_code": "HHDFS76240000/AMS",
+        "collected_at": "2026-12-16T16:50:09+09:00",
+        "is_final": true,
+        "revised_from": -1.28
       },
       "us_spy_close": {
-        "value": 688.535,
+        "value": 688.57,
         "unit": "USD",
         "source": "KIS",
-        "tr_code": "HHDFS76950200/AMS/1600",
-        "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
-        "revised_from": null
+        "tr_code": "HHDFS76240000/AMS",
+        "collected_at": "2026-12-16T16:50:09+09:00",
+        "is_final": true,
+        "revised_from": 688.535
       },
       "us_tsm_chg_pct": {
         "value": -1.79,
@@ -3677,7 +3677,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/NYS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_tsm_close": {
@@ -3686,7 +3686,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/NYS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_vix_chg_pct": {
@@ -3713,7 +3713,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_xlb_close": {
@@ -3722,7 +3722,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_xlc_chg_pct": {
@@ -3731,7 +3731,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_xlc_close": {
@@ -3740,7 +3740,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_xle_chg_pct": {
@@ -3749,7 +3749,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_xle_close": {
@@ -3758,7 +3758,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_xlf_chg_pct": {
@@ -3767,7 +3767,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_xlf_close": {
@@ -3776,7 +3776,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_xli_chg_pct": {
@@ -3785,7 +3785,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_xli_close": {
@@ -3794,7 +3794,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_xlk_chg_pct": {
@@ -3803,7 +3803,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_xlk_close": {
@@ -3812,7 +3812,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_xlp_chg_pct": {
@@ -3821,7 +3821,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_xlp_close": {
@@ -3830,7 +3830,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_xlre_chg_pct": {
@@ -3839,7 +3839,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_xlre_close": {
@@ -3848,7 +3848,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_xlu_chg_pct": {
@@ -3857,7 +3857,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_xlu_close": {
@@ -3866,7 +3866,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_xlv_chg_pct": {
@@ -3875,7 +3875,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_xlv_close": {
@@ -3884,7 +3884,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_xly_chg_pct": {
@@ -3893,7 +3893,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "us_xly_close": {
@@ -3902,7 +3902,7 @@
         "source": "KIS",
         "tr_code": "HHDFS76950200/AMS/1600",
         "collected_at": "2026-12-16T06:30:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       }
     },
@@ -8395,13 +8395,11 @@
   },
   "runs": {
     "kr_last": {
-      "at": "2026-12-16T15:45:00+09:00",
-      "job": "market_snapshot_1545",
+      "at": "2026-12-16T16:50:00+09:00",
+      "job": "market_snapshot_1650",
       "trade_date": "2026-12-16",
-      "succeeded_count": 36,
-      "failed_metrics": [
-        "usdkrw_1530"
-      ]
+      "succeeded_count": 37,
+      "failed_metrics": []
     },
     "us_last": {
       "at": "2026-12-16T08:30:00+09:00",
