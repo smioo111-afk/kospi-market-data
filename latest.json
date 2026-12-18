@@ -1,8 +1,334 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T08:30:43+09:00",
-  "generated_by": "us_snapshot_0830",
+  "generated_at": "2026-12-18T15:45:13+09:00",
+  "generated_by": "market_snapshot_1545",
   "kr": {
+    "2026-12-18": {
+      "adv_count": {
+        "value": 389.0,
+        "unit": "종목",
+        "source": "KIS",
+        "tr_code": "FHPUP02100000/0001",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "dec_count": {
+        "value": 468.0,
+        "unit": "종목",
+        "source": "KIS",
+        "tr_code": "FHPUP02100000/0001",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "frgn_futures_net_all_amt": {
+        "value": 607939.0,
+        "unit": "백만원",
+        "source": "KIS",
+        "tr_code": "FHPTJ04040000/K2I",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "frgn_futures_net_all_qty": {
+        "value": 3097.0,
+        "unit": "계약",
+        "source": "KIS",
+        "tr_code": "FHPTJ04040000/K2I",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "investor_frgn_kosdaq": {
+        "value": 72343.0,
+        "unit": "백만원",
+        "source": "KIS",
+        "tr_code": "FHPTJ04040000/KSQ",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "investor_frgn_kospi": {
+        "value": -293745.0,
+        "unit": "백만원",
+        "source": "KIS",
+        "tr_code": "FHPTJ04040000/KSP",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "investor_orgn_kosdaq": {
+        "value": 105837.0,
+        "unit": "백만원",
+        "source": "KIS",
+        "tr_code": "FHPTJ04040000/KSQ",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "investor_orgn_kospi": {
+        "value": 422822.0,
+        "unit": "백만원",
+        "source": "KIS",
+        "tr_code": "FHPTJ04040000/KSP",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "investor_prsn_kosdaq": {
+        "value": -147831.0,
+        "unit": "백만원",
+        "source": "KIS",
+        "tr_code": "FHPTJ04040000/KSQ",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "investor_prsn_kospi": {
+        "value": -200896.0,
+        "unit": "백만원",
+        "source": "KIS",
+        "tr_code": "FHPTJ04040000/KSP",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "k200_chg_pct": {
+        "value": 0.01,
+        "unit": "%",
+        "source": "KIS",
+        "tr_code": "FHPUP02120000/2001",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "k200_close": {
+        "value": 790.88,
+        "unit": "pt",
+        "source": "KIS",
+        "tr_code": "FHPUP02120000/2001",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "k200_high": {
+        "value": 805.5,
+        "unit": "pt",
+        "source": "KIS",
+        "tr_code": "FHPUP02120000/2001",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "k200_low": {
+        "value": 784.53,
+        "unit": "pt",
+        "source": "KIS",
+        "tr_code": "FHPUP02120000/2001",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "k200_open": {
+        "value": 788.96,
+        "unit": "pt",
+        "source": "KIS",
+        "tr_code": "FHPUP02120000/2001",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "k200_tr_pbmn": {
+        "value": 14296007.0,
+        "unit": "백만원",
+        "source": "KIS",
+        "tr_code": "FHPUP02120000/2001",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "k200f_close": {
+        "value": 782.55,
+        "unit": "pt",
+        "source": "KIS",
+        "tr_code": "FHKIF03020100/A01703",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "kosdaq_chg_pct": {
+        "value": 0.47,
+        "unit": "%",
+        "source": "KIS",
+        "tr_code": "FHPUP02120000/1001",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "kosdaq_close": {
+        "value": 746.92,
+        "unit": "pt",
+        "source": "KIS",
+        "tr_code": "FHPUP02120000/1001",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "kosdaq_high": {
+        "value": 756.89,
+        "unit": "pt",
+        "source": "KIS",
+        "tr_code": "FHPUP02120000/1001",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "kosdaq_low": {
+        "value": 742.03,
+        "unit": "pt",
+        "source": "KIS",
+        "tr_code": "FHPUP02120000/1001",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "kosdaq_open": {
+        "value": 747.56,
+        "unit": "pt",
+        "source": "KIS",
+        "tr_code": "FHPUP02120000/1001",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "kosdaq_tr_pbmn": {
+        "value": 7686505.0,
+        "unit": "백만원",
+        "source": "KIS",
+        "tr_code": "FHPUP02120000/1001",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "kospi_chg_pct": {
+        "value": -0.06,
+        "unit": "%",
+        "source": "KIS",
+        "tr_code": "FHPUP02120000/0001",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "kospi_close": {
+        "value": 5150.48,
+        "unit": "pt",
+        "source": "KIS",
+        "tr_code": "FHPUP02120000/0001",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "kospi_high": {
+        "value": 5236.44,
+        "unit": "pt",
+        "source": "KIS",
+        "tr_code": "FHPUP02120000/0001",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "kospi_low": {
+        "value": 5113.76,
+        "unit": "pt",
+        "source": "KIS",
+        "tr_code": "FHPUP02120000/0001",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "kospi_open": {
+        "value": 5145.57,
+        "unit": "pt",
+        "source": "KIS",
+        "tr_code": "FHPUP02120000/0001",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "kospi_tr_pbmn": {
+        "value": 15634453.0,
+        "unit": "백만원",
+        "source": "KIS",
+        "tr_code": "FHPUP02120000/0001",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "ktb10y": {
+        "value": 3.682,
+        "unit": "%",
+        "source": "ECOS",
+        "tr_code": "FHKST03030100/Y0106",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "ktb3y": {
+        "value": 3.549,
+        "unit": "%",
+        "source": "ECOS",
+        "tr_code": "FHKST03030100/Y0101",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "lower_limit": {
+        "value": 0.0,
+        "unit": "종목",
+        "source": "KIS",
+        "tr_code": "FHPUP02100000/0001",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "unch_count": {
+        "value": 50.0,
+        "unit": "종목",
+        "source": "KIS",
+        "tr_code": "FHPUP02100000/0001",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "upper_limit": {
+        "value": 0.0,
+        "unit": "종목",
+        "source": "KIS",
+        "tr_code": "FHPUP02100000/0001",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "usdkrw_1530": {
+        "value": null,
+        "unit": "원",
+        "source": "ECOS",
+        "tr_code": "731Y003/0000003",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      },
+      "vkospi": {
+        "value": 44.16,
+        "unit": "pt",
+        "source": "KIS",
+        "tr_code": "FHPUP02120000/0503",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": false,
+        "revised_from": null
+      }
+    },
     "2026-12-17": {
       "adv_count": {
         "value": 575.0,
@@ -28,7 +354,7 @@
         "source": "KIS",
         "tr_code": "FHPTJ04040000/K2I",
         "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "frgn_futures_net_all_qty": {
@@ -37,62 +363,62 @@
         "source": "KIS",
         "tr_code": "FHPTJ04040000/K2I",
         "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "investor_frgn_kosdaq": {
-        "value": 29535.0,
+        "value": 65573.0,
         "unit": "백만원",
         "source": "KIS",
         "tr_code": "FHPTJ04040000/KSQ",
-        "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
-        "revised_from": null
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": true,
+        "revised_from": 29535.0
       },
       "investor_frgn_kospi": {
-        "value": -479417.0,
+        "value": -425868.0,
         "unit": "백만원",
         "source": "KIS",
         "tr_code": "FHPTJ04040000/KSP",
-        "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
-        "revised_from": null
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": true,
+        "revised_from": -479417.0
       },
       "investor_orgn_kosdaq": {
-        "value": 88834.0,
+        "value": 92187.0,
         "unit": "백만원",
         "source": "KIS",
         "tr_code": "FHPTJ04040000/KSQ",
-        "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
-        "revised_from": null
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": true,
+        "revised_from": 88834.0
       },
       "investor_orgn_kospi": {
-        "value": 837447.0,
+        "value": 841558.0,
         "unit": "백만원",
         "source": "KIS",
         "tr_code": "FHPTJ04040000/KSP",
-        "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
-        "revised_from": null
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": true,
+        "revised_from": 837447.0
       },
       "investor_prsn_kosdaq": {
-        "value": -129230.0,
+        "value": -144938.0,
         "unit": "백만원",
         "source": "KIS",
         "tr_code": "FHPTJ04040000/KSQ",
-        "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
-        "revised_from": null
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": true,
+        "revised_from": -129230.0
       },
       "investor_prsn_kospi": {
-        "value": -379324.0,
+        "value": -445487.0,
         "unit": "백만원",
         "source": "KIS",
         "tr_code": "FHPTJ04040000/KSP",
-        "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
-        "revised_from": null
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": true,
+        "revised_from": -379324.0
       },
       "k200_chg_pct": {
         "value": 2.46,
@@ -100,7 +426,7 @@
         "source": "KIS",
         "tr_code": "FHPUP02120000/2001",
         "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "k200_close": {
@@ -109,7 +435,7 @@
         "source": "KIS",
         "tr_code": "FHPUP02120000/2001",
         "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "k200_high": {
@@ -118,7 +444,7 @@
         "source": "KIS",
         "tr_code": "FHPUP02120000/2001",
         "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "k200_low": {
@@ -127,7 +453,7 @@
         "source": "KIS",
         "tr_code": "FHPUP02120000/2001",
         "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "k200_open": {
@@ -136,17 +462,17 @@
         "source": "KIS",
         "tr_code": "FHPUP02120000/2001",
         "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "k200_tr_pbmn": {
-        "value": 11539409.0,
+        "value": 12348126.0,
         "unit": "백만원",
         "source": "KIS",
         "tr_code": "FHPUP02120000/2001",
-        "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
-        "revised_from": null
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": true,
+        "revised_from": 11539409.0
       },
       "k200f_close": {
         "value": 784.75,
@@ -154,7 +480,7 @@
         "source": "KIS",
         "tr_code": "FHKIF03020100/A01703",
         "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "k200f_night_close": {
@@ -208,7 +534,7 @@
         "source": "KIS",
         "tr_code": "FHPUP02120000/1001",
         "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "kosdaq_close": {
@@ -217,7 +543,7 @@
         "source": "KIS",
         "tr_code": "FHPUP02120000/1001",
         "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "kosdaq_high": {
@@ -226,7 +552,7 @@
         "source": "KIS",
         "tr_code": "FHPUP02120000/1001",
         "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "kosdaq_low": {
@@ -235,7 +561,7 @@
         "source": "KIS",
         "tr_code": "FHPUP02120000/1001",
         "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "kosdaq_open": {
@@ -244,17 +570,17 @@
         "source": "KIS",
         "tr_code": "FHPUP02120000/1001",
         "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "kosdaq_tr_pbmn": {
-        "value": 6997844.0,
+        "value": 7537136.0,
         "unit": "백만원",
         "source": "KIS",
         "tr_code": "FHPUP02120000/1001",
-        "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
-        "revised_from": null
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": true,
+        "revised_from": 6997844.0
       },
       "kospi_chg_pct": {
         "value": 2.26,
@@ -262,7 +588,7 @@
         "source": "KIS",
         "tr_code": "FHPUP02120000/0001",
         "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "kospi_close": {
@@ -271,7 +597,7 @@
         "source": "KIS",
         "tr_code": "FHPUP02120000/0001",
         "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "kospi_high": {
@@ -280,7 +606,7 @@
         "source": "KIS",
         "tr_code": "FHPUP02120000/0001",
         "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "kospi_low": {
@@ -289,7 +615,7 @@
         "source": "KIS",
         "tr_code": "FHPUP02120000/0001",
         "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "kospi_open": {
@@ -298,17 +624,17 @@
         "source": "KIS",
         "tr_code": "FHPUP02120000/0001",
         "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "kospi_tr_pbmn": {
-        "value": 12776005.0,
+        "value": 13738220.0,
         "unit": "백만원",
         "source": "KIS",
         "tr_code": "FHPUP02120000/0001",
-        "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
-        "revised_from": null
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": true,
+        "revised_from": 12776005.0
       },
       "ktb10y": {
         "value": 3.645,
@@ -316,7 +642,7 @@
         "source": "ECOS",
         "tr_code": "817Y002/010210000",
         "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "ktb3y": {
@@ -325,7 +651,7 @@
         "source": "ECOS",
         "tr_code": "817Y002/010200000",
         "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       },
       "lower_limit": {
@@ -361,7 +687,16 @@
         "source": "ECOS",
         "tr_code": "731Y003/0000003",
         "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
+        "is_final": true,
+        "revised_from": null
+      },
+      "usdkrw_final_0200": {
+        "value": 1342.0,
+        "unit": "원",
+        "source": "KIS",
+        "tr_code": "FHKST03030100/FX@KRW",
+        "collected_at": "2026-12-18T15:45:00+09:00",
+        "is_final": true,
         "revised_from": null
       },
       "vkospi": {
@@ -370,7 +705,7 @@
         "source": "KIS",
         "tr_code": "FHPUP02120000/0503",
         "collected_at": "2026-12-17T16:50:00+09:00",
-        "is_final": false,
+        "is_final": true,
         "revised_from": null
       }
     },
@@ -3262,287 +3597,6 @@
       },
       "vkospi": {
         "value": 50.8,
-        "unit": "pt",
-        "source": "KIS",
-        "tr_code": "FHPUP02120000/0503",
-        "collected_at": "2026-12-08T15:45:00+09:00",
-        "is_final": true,
-        "revised_from": null
-      }
-    },
-    "2026-12-04": {
-      "frgn_futures_net_all_amt": {
-        "value": 1350442.0,
-        "unit": "백만원",
-        "source": "KIS",
-        "tr_code": "FHPTJ04040000/K2I",
-        "collected_at": "2026-12-08T15:45:00+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "frgn_futures_net_all_qty": {
-        "value": 6451.0,
-        "unit": "계약",
-        "source": "KIS",
-        "tr_code": "FHPTJ04040000/K2I",
-        "collected_at": "2026-12-08T15:45:00+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "investor_frgn_kosdaq": {
-        "value": 122566.0,
-        "unit": "백만원",
-        "source": "KIS",
-        "tr_code": "FHPTJ04040000/KSQ",
-        "collected_at": "2026-12-08T15:45:00+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "investor_frgn_kospi": {
-        "value": -1010333.0,
-        "unit": "백만원",
-        "source": "KIS",
-        "tr_code": "FHPTJ04040000/KSP",
-        "collected_at": "2026-12-08T15:45:00+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "investor_orgn_kosdaq": {
-        "value": -433952.0,
-        "unit": "백만원",
-        "source": "KIS",
-        "tr_code": "FHPTJ04040000/KSQ",
-        "collected_at": "2026-12-08T15:45:00+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "investor_orgn_kospi": {
-        "value": 565736.0,
-        "unit": "백만원",
-        "source": "KIS",
-        "tr_code": "FHPTJ04040000/KSP",
-        "collected_at": "2026-12-08T15:45:00+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "investor_prsn_kosdaq": {
-        "value": 319573.0,
-        "unit": "백만원",
-        "source": "KIS",
-        "tr_code": "FHPTJ04040000/KSQ",
-        "collected_at": "2026-12-08T15:45:00+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "investor_prsn_kospi": {
-        "value": -506864.0,
-        "unit": "백만원",
-        "source": "KIS",
-        "tr_code": "FHPTJ04040000/KSP",
-        "collected_at": "2026-12-08T15:45:00+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "k200_chg_pct": {
-        "value": -5.26,
-        "unit": "%",
-        "source": "KIS",
-        "tr_code": "FHPUP02120000/2001",
-        "collected_at": "2026-12-12T00:27:17+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "k200_close": {
-        "value": 812.65,
-        "unit": "pt",
-        "source": "KIS",
-        "tr_code": "FHPUP02120000/2001",
-        "collected_at": "2026-12-12T00:27:17+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "k200_high": {
-        "value": 887.72,
-        "unit": "pt",
-        "source": "KIS",
-        "tr_code": "FHPUP02120000/2001",
-        "collected_at": "2026-12-12T00:27:17+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "k200_low": {
-        "value": 810.25,
-        "unit": "pt",
-        "source": "KIS",
-        "tr_code": "FHPUP02120000/2001",
-        "collected_at": "2026-12-12T00:27:17+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "k200_open": {
-        "value": 875.36,
-        "unit": "pt",
-        "source": "KIS",
-        "tr_code": "FHPUP02120000/2001",
-        "collected_at": "2026-12-12T00:27:17+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "k200_tr_pbmn": {
-        "value": 23523825.0,
-        "unit": "백만원",
-        "source": "KIS",
-        "tr_code": "FHPUP02120000/2001",
-        "collected_at": "2026-12-12T00:27:17+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "kosdaq_chg_pct": {
-        "value": -5.92,
-        "unit": "%",
-        "source": "KIS",
-        "tr_code": "FHPUP02120000/1001",
-        "collected_at": "2026-12-08T15:45:00+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "kosdaq_close": {
-        "value": 711.39,
-        "unit": "pt",
-        "source": "KIS",
-        "tr_code": "FHPUP02120000/1001",
-        "collected_at": "2026-12-08T15:45:00+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "kosdaq_high": {
-        "value": 759.68,
-        "unit": "pt",
-        "source": "KIS",
-        "tr_code": "FHPUP02120000/1001",
-        "collected_at": "2026-12-08T15:45:00+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "kosdaq_low": {
-        "value": 708.47,
-        "unit": "pt",
-        "source": "KIS",
-        "tr_code": "FHPUP02120000/1001",
-        "collected_at": "2026-12-08T15:45:00+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "kosdaq_open": {
-        "value": 758.77,
-        "unit": "pt",
-        "source": "KIS",
-        "tr_code": "FHPUP02120000/1001",
-        "collected_at": "2026-12-12T00:27:17+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "kosdaq_tr_pbmn": {
-        "value": 9343718.0,
-        "unit": "백만원",
-        "source": "KIS",
-        "tr_code": "FHPUP02120000/1001",
-        "collected_at": "2026-12-08T15:45:00+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "kospi_chg_pct": {
-        "value": -5.01,
-        "unit": "%",
-        "source": "KIS",
-        "tr_code": "FHPUP02120000/0001",
-        "collected_at": "2026-12-08T15:45:00+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "kospi_close": {
-        "value": 5241.55,
-        "unit": "pt",
-        "source": "KIS",
-        "tr_code": "FHPUP02120000/0001",
-        "collected_at": "2026-12-08T15:45:00+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "kospi_high": {
-        "value": 5682.55,
-        "unit": "pt",
-        "source": "KIS",
-        "tr_code": "FHPUP02120000/0001",
-        "collected_at": "2026-12-08T15:45:00+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "kospi_low": {
-        "value": 5226.87,
-        "unit": "pt",
-        "source": "KIS",
-        "tr_code": "FHPUP02120000/0001",
-        "collected_at": "2026-12-08T15:45:00+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "kospi_open": {
-        "value": 5619.51,
-        "unit": "pt",
-        "source": "KIS",
-        "tr_code": "FHPUP02120000/0001",
-        "collected_at": "2026-12-12T00:27:17+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "kospi_tr_pbmn": {
-        "value": 26045701.0,
-        "unit": "백만원",
-        "source": "KIS",
-        "tr_code": "FHPUP02120000/0001",
-        "collected_at": "2026-12-08T15:45:00+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "ktb10y": {
-        "value": 3.929,
-        "unit": "%",
-        "source": "ECOS",
-        "tr_code": "817Y002/010210000",
-        "collected_at": "2026-12-10T20:09:37+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "ktb3y": {
-        "value": 3.741,
-        "unit": "%",
-        "source": "ECOS",
-        "tr_code": "817Y002/010200000",
-        "collected_at": "2026-12-10T20:09:37+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "usdkrw_1530": {
-        "value": 1322.7,
-        "unit": "원",
-        "source": "ECOS",
-        "tr_code": "731Y003/0000003",
-        "collected_at": "2026-12-08T15:45:00+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "usdkrw_final_0200": {
-        "value": 1318.2,
-        "unit": "원",
-        "source": "KIS",
-        "tr_code": "FHKST03030100/FX@KRW",
-        "collected_at": "2026-12-08T15:45:00+09:00",
-        "is_final": true,
-        "revised_from": null
-      },
-      "vkospi": {
-        "value": 48.71,
         "unit": "pt",
         "source": "KIS",
         "tr_code": "FHPUP02120000/0503",
@@ -9520,11 +9574,13 @@
   },
   "runs": {
     "kr_last": {
-      "at": "2026-12-17T16:50:00+09:00",
-      "job": "market_snapshot_1650",
-      "trade_date": "2026-12-17",
-      "succeeded_count": 37,
-      "failed_metrics": []
+      "at": "2026-12-18T15:45:00+09:00",
+      "job": "market_snapshot_1545",
+      "trade_date": "2026-12-18",
+      "succeeded_count": 36,
+      "failed_metrics": [
+        "usdkrw_1530"
+      ]
     },
     "us_last": {
       "at": "2026-12-18T08:30:00+09:00",
@@ -9553,84 +9609,84 @@
     }
   },
   "technicals": {
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "kospi": {
-      "date": "2026-12-17",
-      "close": 5153.66,
-      "n_days": 497,
-      "ma20": 5104.33,
-      "ma60": 5648.23,
-      "ma120": 6291.91,
+      "date": "2026-12-18",
+      "close": 5150.48,
+      "n_days": 498,
+      "ma20": 5118.36,
+      "ma60": 5617.28,
+      "ma120": 6260.41,
       "low20": 4586.8,
       "high20": 5682.55,
       "low60": 4586.8,
       "high60": 7171.44,
-      "rsi14": 47.79,
-      "macd": -73.17,
-      "macd_signal": -89.54,
-      "macd_hist": 16.36,
-      "bb_upper": 5560.56,
-      "bb_mid": 5104.33,
-      "bb_lower": 4648.1,
-      "bb_pct_b": 0.554,
-      "tr_pbmn": 12776005.0,
-      "tr_pbmn_ratio20": 0.755,
+      "rsi14": 47.71,
+      "macd": -67.68,
+      "macd_signal": -85.17,
+      "macd_hist": 17.48,
+      "bb_upper": 5561.98,
+      "bb_mid": 5118.36,
+      "bb_lower": 4674.74,
+      "bb_pct_b": 0.536,
+      "tr_pbmn": 15634453.0,
+      "tr_pbmn_ratio20": 0.923,
       "cb_next_session": {
-        "base_close": 5153.66,
-        "l1_minus8": 4741.37,
-        "l2_minus15": 4380.61,
-        "l3_minus20": 4122.93
+        "base_close": 5150.48,
+        "l1_minus8": 4738.44,
+        "l2_minus15": 4377.91,
+        "l3_minus20": 4120.38
       }
     },
     "kosdaq": {
-      "date": "2026-12-17",
-      "close": 743.46,
-      "n_days": 497,
-      "ma20": 709.21,
-      "ma60": 749.71,
-      "ma120": 781.19,
+      "date": "2026-12-18",
+      "close": 746.92,
+      "n_days": 498,
+      "ma20": 714.27,
+      "ma60": 748.22,
+      "ma120": 780.01,
       "low20": 618.74,
       "high20": 759.68,
       "low60": 618.74,
       "high60": 921.73,
-      "rsi14": 55.2,
-      "macd": 6.57,
-      "macd_signal": 1.33,
-      "macd_hist": 5.24,
-      "bb_upper": 781.61,
-      "bb_mid": 709.21,
-      "bb_lower": 636.8,
-      "bb_pct_b": 0.737,
-      "tr_pbmn": 6997844.0,
-      "tr_pbmn_ratio20": 1.031,
+      "rsi14": 55.86,
+      "macd": 7.75,
+      "macd_signal": 2.61,
+      "macd_hist": 5.14,
+      "bb_upper": 782.22,
+      "bb_mid": 714.27,
+      "bb_lower": 646.31,
+      "bb_pct_b": 0.74,
+      "tr_pbmn": 7686505.0,
+      "tr_pbmn_ratio20": 1.11,
       "cb_next_session": {
-        "base_close": 743.46,
-        "l1_minus8": 683.98,
-        "l2_minus15": 631.94,
-        "l3_minus20": 594.77
+        "base_close": 746.92,
+        "l1_minus8": 687.17,
+        "l2_minus15": 634.88,
+        "l3_minus20": 597.54
       }
     },
     "k200": {
-      "date": "2026-12-17",
-      "close": 790.84,
-      "n_days": 497,
-      "ma20": 787.94,
-      "ma60": 880.86,
-      "ma120": 989.54,
+      "date": "2026-12-18",
+      "close": 790.88,
+      "n_days": 498,
+      "ma20": 789.72,
+      "ma60": 875.51,
+      "ma120": 984.01,
       "low20": 710.63,
       "high20": 887.72,
       "low60": 710.63,
       "high60": 1141.18,
-      "rsi14": 46.96,
-      "macd": -14.91,
-      "macd_signal": -16.96,
-      "macd_hist": 2.05,
-      "bb_upper": 860.31,
-      "bb_mid": 787.94,
-      "bb_lower": 715.58,
-      "bb_pct_b": 0.52,
-      "tr_pbmn": 11539409.0,
-      "tr_pbmn_ratio20": 0.759
+      "rsi14": 46.97,
+      "macd": -13.9,
+      "macd_signal": -16.35,
+      "macd_hist": 2.45,
+      "bb_upper": 860.52,
+      "bb_mid": 789.72,
+      "bb_lower": 718.92,
+      "bb_pct_b": 0.508,
+      "tr_pbmn": 14296007.0,
+      "tr_pbmn_ratio20": 0.938
     },
     "spx": {
       "date": "2026-12-17",
