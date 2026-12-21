@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T06:35:29+09:00",
+  "generated_at": "2026-12-22T06:35:33+09:00",
   "generated_by": "us_snapshot_0630",
   "market": "us",
   "trade_date": "2026-12-14",
@@ -652,6 +652,15 @@
       "source": "FRED",
       "tr_code": "FRED/BAMLC0A0CM",
       "collected_at": "2026-12-16T06:30:00+09:00",
+      "is_final": true,
+      "revised_from": null
+    },
+    "fred_usd_broad": {
+      "value": 125.5745,
+      "unit": "Index Jan 2006=100",
+      "source": "FRED",
+      "tr_code": "FRED/DTWEXBGS",
+      "collected_at": "2026-12-22T06:30:00+09:00",
       "is_final": true,
       "revised_from": null
     }

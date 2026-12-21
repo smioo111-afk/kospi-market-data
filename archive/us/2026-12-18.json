@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T16:50:24+09:00",
-  "generated_by": "market_snapshot_1650",
+  "generated_at": "2026-12-22T06:35:33+09:00",
+  "generated_by": "us_snapshot_0630",
   "market": "us",
   "trade_date": "2026-12-18",
   "metrics": {
@@ -618,5 +618,51 @@
       "revised_from": null
     }
   },
-  "fred": {}
+  "fred": {
+    "fred_dfii10": {
+      "value": 2.84,
+      "unit": "%",
+      "source": "FRED",
+      "tr_code": "FRED/DFII10",
+      "collected_at": "2026-12-22T06:30:00+09:00",
+      "is_final": false,
+      "revised_from": null
+    },
+    "fred_dgs10": {
+      "value": 4.98,
+      "unit": "%",
+      "source": "FRED",
+      "tr_code": "FRED/DGS10",
+      "collected_at": "2026-12-22T06:30:00+09:00",
+      "is_final": false,
+      "revised_from": null
+    },
+    "fred_hy_oas": {
+      "value": 3.65,
+      "unit": "%",
+      "source": "FRED",
+      "tr_code": "FRED/BAMLH0A0HYM2",
+      "collected_at": "2026-12-22T06:30:00+09:00",
+      "is_final": false,
+      "revised_from": null
+    },
+    "fred_ig_oas": {
+      "value": 0.97,
+      "unit": "%",
+      "source": "FRED",
+      "tr_code": "FRED/BAMLC0A0CM",
+      "collected_at": "2026-12-22T06:30:00+09:00",
+      "is_final": false,
+      "revised_from": null
+    },
+    "fred_usd_broad": {
+      "value": 125.8799,
+      "unit": "Index Jan 2006=100",
+      "source": "FRED",
+      "tr_code": "FRED/DTWEXBGS",
+      "collected_at": "2026-12-22T06:30:00+09:00",
+      "is_final": false,
+      "revised_from": null
+    }
+  }
 }
