@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T08:30:39+09:00",
-  "generated_by": "us_snapshot_0830",
+  "generated_at": "2026-12-26T06:30:17+09:00",
+  "generated_by": "us_snapshot_0630",
   "kr": {
     "2026-12-24": {
       "adv_count": {
@@ -10238,41 +10238,12 @@
       "failed_metrics": []
     },
     "us_last": {
-      "at": "2026-12-25T08:30:00+09:00",
-      "job": "us_snapshot_0830",
+      "at": "2026-12-26T06:30:00+09:00",
+      "job": "us_snapshot_0630",
       "ref_date": "2026-12-24",
-      "holiday": false,
-      "succeeded_count": 50,
-      "failed_metrics": [
-        "us_ewy_chg_pct",
-        "us_ewy_close",
-        "us_hyg_chg_pct",
-        "us_hyg_close",
-        "us_ief_chg_pct",
-        "us_ief_close",
-        "us_lqd_chg_pct",
-        "us_lqd_close",
-        "us_rsp_chg_pct",
-        "us_rsp_close",
-        "us_xlb_chg_pct",
-        "us_xlb_close",
-        "us_xlc_chg_pct",
-        "us_xlc_close",
-        "us_xlf_chg_pct",
-        "us_xlf_close",
-        "us_xli_chg_pct",
-        "us_xli_close",
-        "us_xlk_chg_pct",
-        "us_xlk_close",
-        "us_xlre_chg_pct",
-        "us_xlre_close",
-        "us_xlu_chg_pct",
-        "us_xlu_close",
-        "us_xlv_chg_pct",
-        "us_xlv_close",
-        "us_xly_chg_pct",
-        "us_xly_close"
-      ],
+      "holiday": true,
+      "succeeded_count": 10,
+      "failed_metrics": [],
       "us_calendar": [
         "2026-12-04",
         "2026-12-07",
