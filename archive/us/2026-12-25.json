@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-30T06:35:32+09:00",
+  "generated_by": "us_snapshot_0630",
+  "market": "us",
+  "trade_date": "2026-12-25",
+  "metrics": {},
+  "fred": {
+    "fred_dfii10": {
+      "value": null,
+      "unit": "%",
+      "source": "FRED",
+      "tr_code": "FRED/DFII10",
+      "collected_at": "2026-12-30T06:30:00+09:00",
+      "is_final": false,
+      "revised_from": null
+    },
+    "fred_dgs10": {
+      "value": null,
+      "unit": "%",
+      "source": "FRED",
+      "tr_code": "FRED/DGS10",
+      "collected_at": "2026-12-30T06:30:00+09:00",
+      "is_final": false,
+      "revised_from": null
+    }
+  }
+}
