@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T06:30:14+09:00",
-  "generated_by": "us_snapshot_0630",
+  "generated_at": "2027-01-02T08:30:18+09:00",
+  "generated_by": "us_snapshot_0830",
   "kr": {
     "2026-12-30": {
       "adv_count": {
@@ -10238,8 +10238,8 @@
       "failed_metrics": []
     },
     "us_last": {
-      "at": "2027-01-02T06:30:00+09:00",
-      "job": "us_snapshot_0630",
+      "at": "2027-01-02T08:30:00+09:00",
+      "job": "us_snapshot_0830",
       "ref_date": "2026-12-31",
       "holiday": true,
       "succeeded_count": 10,
